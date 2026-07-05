@@ -1,0 +1,672 @@
+[
+  {
+    "id": 0,
+    "en": "astonish",
+    "pl": "zadziwić"
+  },
+  {
+    "id": 1,
+    "en": "humbling",
+    "pl": "upokarzający"
+  },
+  {
+    "id": 2,
+    "en": "chunk of",
+    "pl": "kawałek"
+  },
+  {
+    "id": 3,
+    "en": "in decline",
+    "pl": "w upadku"
+  },
+  {
+    "id": 4,
+    "en": "overexposed",
+    "pl": "prześwietlony"
+  },
+  {
+    "id": 5,
+    "en": "vague",
+    "pl": "niejasny"
+  },
+  {
+    "id": 6,
+    "en": "cohesion",
+    "pl": "spójność"
+  },
+  {
+    "id": 7,
+    "en": "absolutely hooked",
+    "pl": "absolutnie uzależniony"
+  },
+  {
+    "id": 8,
+    "en": "mimic",
+    "pl": "imitować"
+  },
+  {
+    "id": 9,
+    "en": "homicide",
+    "pl": "zabójstwo"
+  },
+  {
+    "id": 10,
+    "en": "wage",
+    "pl": "płaca"
+  },
+  {
+    "id": 11,
+    "en": "outskirt",
+    "pl": "obrzeża"
+  },
+  {
+    "id": 12,
+    "en": "regrets it",
+    "pl": "żałuje tego"
+  },
+  {
+    "id": 13,
+    "en": "superior",
+    "pl": "znakomity"
+  },
+  {
+    "id": 14,
+    "en": "inevitable",
+    "pl": "nieunikniony"
+  },
+  {
+    "id": 15,
+    "en": "backyard’s brawler",
+    "pl": "awanturnik z podwórka"
+  },
+  {
+    "id": 16,
+    "en": "major",
+    "pl": "główny"
+  },
+  {
+    "id": 17,
+    "en": "as well",
+    "pl": "również"
+  },
+  {
+    "id": 18,
+    "en": "strugle",
+    "pl": "walka"
+  },
+  {
+    "id": 19,
+    "en": "amused",
+    "pl": "rozbawiony"
+  },
+  {
+    "id": 20,
+    "en": "purpose",
+    "pl": "zamiar"
+  },
+  {
+    "id": 21,
+    "en": "afford",
+    "pl": "pozwalać"
+  },
+  {
+    "id": 22,
+    "en": "fairness",
+    "pl": "uczciwość"
+  },
+  {
+    "id": 23,
+    "en": "certainty",
+    "pl": "pewność"
+  },
+  {
+    "id": 24,
+    "en": "osiągnąć",
+    "pl": "to achieve"
+  },
+  {
+    "id": 25,
+    "en": "beeing",
+    "pl": "bycie"
+  },
+  {
+    "id": 26,
+    "en": "sightseeing",
+    "pl": "zwiedzanie"
+  },
+  {
+    "id": 27,
+    "en": "graditiude",
+    "pl": "wdzięczność"
+  },
+  {
+    "id": 28,
+    "en": "self-confidence",
+    "pl": "pewność siebie"
+  },
+  {
+    "id": 29,
+    "en": "pleased",
+    "pl": "zadowolony"
+  },
+  {
+    "id": 30,
+    "en": "bring up",
+    "pl": "wychować"
+  },
+  {
+    "id": 31,
+    "en": "szacunek",
+    "pl": "respect"
+  },
+  {
+    "id": 32,
+    "en": "complain",
+    "pl": "narzekać"
+  },
+  {
+    "id": 33,
+    "en": "grumpy",
+    "pl": "zrzędliwy"
+  },
+  {
+    "id": 34,
+    "en": "supervisor",
+    "pl": "kierownik"
+  },
+  {
+    "id": 35,
+    "en": "gotta admit",
+    "pl": "muszę przyznać"
+  },
+  {
+    "id": 36,
+    "en": "courageous",
+    "pl": "odważny"
+  },
+  {
+    "id": 37,
+    "en": "involve",
+    "pl": "zaangażować"
+  },
+  {
+    "id": 38,
+    "en": "confidence",
+    "pl": "zaufanie"
+  },
+  {
+    "id": 39,
+    "en": "mention",
+    "pl": "wzmianka"
+  },
+  {
+    "id": 40,
+    "en": "reclaim",
+    "pl": "odzyskać"
+  },
+  {
+    "id": 41,
+    "en": "clutches of mighty enemy",
+    "pl": "szpony potężnego wroga"
+  },
+  {
+    "id": 42,
+    "en": "lathe",
+    "pl": "tokarka"
+  },
+  {
+    "id": 43,
+    "en": "admire",
+    "pl": "podziwiać"
+  },
+  {
+    "id": 44,
+    "en": "mantaince",
+    "pl": "konserwacja"
+  },
+  {
+    "id": 45,
+    "en": "concerned",
+    "pl": "zainteresowany"
+  },
+  {
+    "id": 46,
+    "en": "scavenger",
+    "pl": "zamiatacz"
+  },
+  {
+    "id": 47,
+    "en": "disolated",
+    "pl": "odizolowany"
+  },
+  {
+    "id": 48,
+    "en": "rigid",
+    "pl": "sztywny"
+  },
+  {
+    "id": 49,
+    "en": "discourage",
+    "pl": "zniechęcać"
+  },
+  {
+    "id": 50,
+    "en": "rearing",
+    "pl": "hodowanie"
+  },
+  {
+    "id": 51,
+    "en": "weakling",
+    "pl": "słabeusz"
+  },
+  {
+    "id": 52,
+    "en": "diversity",
+    "pl": "różnorodność"
+  },
+  {
+    "id": 53,
+    "en": "orgin",
+    "pl": "pochodzenie"
+  },
+  {
+    "id": 54,
+    "en": "breed",
+    "pl": "rasa"
+  },
+  {
+    "id": 55,
+    "en": "govern",
+    "pl": "rządzić"
+  },
+  {
+    "id": 56,
+    "en": "throughout the day",
+    "pl": "przez cały dzień"
+  },
+  {
+    "id": 57,
+    "en": "resigned to",
+    "pl": "zrezygnował z"
+  },
+  {
+    "id": 58,
+    "en": "come through",
+    "pl": "przeciekać"
+  },
+  {
+    "id": 59,
+    "en": "attend",
+    "pl": "brać udział"
+  },
+  {
+    "id": 60,
+    "en": "attendance",
+    "pl": "frekwencja"
+  },
+  {
+    "id": 61,
+    "en": "Recharge",
+    "pl": "Doładuj"
+  },
+  {
+    "id": 62,
+    "en": "rare",
+    "pl": "rzadki"
+  },
+  {
+    "id": 63,
+    "en": "racoon",
+    "pl": "szop"
+  },
+  {
+    "id": 64,
+    "en": "threat",
+    "pl": "zagrożenie"
+  },
+  {
+    "id": 65,
+    "en": "thread",
+    "pl": "nitka"
+  },
+  {
+    "id": 66,
+    "en": "gained",
+    "pl": "zdobyty"
+  },
+  {
+    "id": 67,
+    "en": "gain",
+    "pl": "osiągać"
+  },
+  {
+    "id": 68,
+    "en": "obscure",
+    "pl": "niejasny"
+  },
+  {
+    "id": 69,
+    "en": "permit",
+    "pl": "zezwolenie"
+  },
+  {
+    "id": 70,
+    "en": "mysterious",
+    "pl": "tajemniczy"
+  },
+  {
+    "id": 71,
+    "en": "preserved",
+    "pl": "zakonserwowany"
+  },
+  {
+    "id": 72,
+    "en": "preserve",
+    "pl": "utrzymywać"
+  },
+  {
+    "id": 73,
+    "en": "relief",
+    "pl": "ulga"
+  },
+  {
+    "id": 74,
+    "en": "raise",
+    "pl": "wznosić"
+  },
+  {
+    "id": 75,
+    "en": "descending order",
+    "pl": "kolejność malejąca"
+  },
+  {
+    "id": 76,
+    "en": "regret",
+    "pl": "żal"
+  },
+  {
+    "id": 77,
+    "en": "Descending",
+    "pl": "Zstępujący"
+  },
+  {
+    "id": 78,
+    "en": "muttering",
+    "pl": "mamroczący"
+  },
+  {
+    "id": 79,
+    "en": "Regardless",
+    "pl": "Mimo wszystko"
+  },
+  {
+    "id": 80,
+    "en": "deceive",
+    "pl": "zwodzić"
+  },
+  {
+    "id": 81,
+    "en": "raised me",
+    "pl": "wychował mnie"
+  },
+  {
+    "id": 82,
+    "en": "retrieve",
+    "pl": "odzyskać"
+  },
+  {
+    "id": 83,
+    "en": "reach",
+    "pl": "dotrzeć"
+  },
+  {
+    "id": 84,
+    "en": "reach",
+    "pl": "zasięg"
+  },
+  {
+    "id": 85,
+    "en": "ceased",
+    "pl": "przerwany"
+  },
+  {
+    "id": 86,
+    "en": "shrill",
+    "pl": "przenikliwy"
+  },
+  {
+    "id": 87,
+    "en": "fierce",
+    "pl": "zaciekły"
+  },
+  {
+    "id": 88,
+    "en": "fainter",
+    "pl": "słabszy"
+  },
+  {
+    "id": 89,
+    "en": "faint",
+    "pl": "mdleć"
+  },
+  {
+    "id": 90,
+    "en": "amiss",
+    "pl": "źle"
+  },
+  {
+    "id": 91,
+    "en": "ill",
+    "pl": "chory"
+  },
+  {
+    "id": 92,
+    "en": "leaping",
+    "pl": "skaczący"
+  },
+  {
+    "id": 93,
+    "en": "sprang",
+    "pl": "wyskoczył"
+  },
+  {
+    "id": 94,
+    "en": "in a matter of",
+    "pl": "w kwestii"
+  },
+  {
+    "id": 95,
+    "en": "favor of a referendum",
+    "pl": "za referendum"
+  },
+  {
+    "id": 96,
+    "en": "mightly",
+    "pl": "potężnie"
+  },
+  {
+    "id": 97,
+    "en": "blasts off",
+    "pl": "wystrzeliwuje"
+  },
+  {
+    "id": 98,
+    "en": "smote",
+    "pl": "uderzyć"
+  },
+  {
+    "id": 99,
+    "en": "deep-throat",
+    "pl": "głębokie gardło"
+  },
+  {
+    "id": 100,
+    "en": "distinguish",
+    "pl": "wyróżnić"
+  },
+  {
+    "id": 101,
+    "en": "harsh",
+    "pl": "szorstki"
+  },
+  {
+    "id": 102,
+    "en": "among",
+    "pl": "wśród"
+  },
+  {
+    "id": 103,
+    "en": "stiffened",
+    "pl": "usztywniony"
+  },
+  {
+    "id": 104,
+    "en": "gazed",
+    "pl": "wpatrywał się"
+  },
+  {
+    "id": 105,
+    "en": "dim",
+    "pl": "ciemny"
+  },
+  {
+    "id": 106,
+    "en": "remote",
+    "pl": "odległy"
+  },
+  {
+    "id": 107,
+    "en": "seemed",
+    "pl": "wydawało się"
+  },
+  {
+    "id": 108,
+    "en": "summit",
+    "pl": "szczyt"
+  },
+  {
+    "id": 109,
+    "en": "perplexities",
+    "pl": "zakłopotania"
+  },
+  {
+    "id": 110,
+    "en": "hesitate",
+    "pl": "wahać się"
+  },
+  {
+    "id": 111,
+    "en": "seeking",
+    "pl": "poszukiwanie"
+  },
+  {
+    "id": 112,
+    "en": "bent to",
+    "pl": "zgięty do"
+  },
+  {
+    "id": 113,
+    "en": "sped on",
+    "pl": "przyspieszył"
+  },
+  {
+    "id": 114,
+    "en": "convey",
+    "pl": "przekazywać"
+  },
+  {
+    "id": 115,
+    "en": "common",
+    "pl": "wspólny"
+  },
+  {
+    "id": 116,
+    "en": "urge",
+    "pl": "pragnienie"
+  },
+  {
+    "id": 117,
+    "en": "indeed",
+    "pl": "Rzeczywiście"
+  },
+  {
+    "id": 118,
+    "en": "intended",
+    "pl": "przeznaczony"
+  },
+  {
+    "id": 119,
+    "en": "trzymaj mocno",
+    "pl": "hold it tight"
+  },
+  {
+    "id": 120,
+    "en": "scuba diving",
+    "pl": "nurkowanie"
+  },
+  {
+    "id": 121,
+    "en": "what brought",
+    "pl": "co przyniosło"
+  },
+  {
+    "id": 122,
+    "en": "sustainable",
+    "pl": "zrównoważony"
+  },
+  {
+    "id": 123,
+    "en": "islet",
+    "pl": "wysepka"
+  },
+  {
+    "id": 124,
+    "en": "picturesque",
+    "pl": "malowniczy"
+  },
+  {
+    "id": 125,
+    "en": "strolling",
+    "pl": "spacerowy"
+  },
+  {
+    "id": 126,
+    "en": "important issue",
+    "pl": "ważna kwestia"
+  },
+  {
+    "id": 127,
+    "en": "issue",
+    "pl": "wydanie"
+  },
+  {
+    "id": 128,
+    "en": "awareness",
+    "pl": "świadomość"
+  },
+  {
+    "id": 129,
+    "en": "approach",
+    "pl": "zbliżać się"
+  },
+  {
+    "id": 130,
+    "en": "engage",
+    "pl": "angażować się"
+  },
+  {
+    "id": 131,
+    "en": "empowering",
+    "pl": "dający siłę"
+  },
+  {
+    "id": 132,
+    "en": "extraordinary",
+    "pl": "nadzwyczajny"
+  },
+  {
+    "id": 133,
+    "en": "Mediterranean",
+    "pl": "śródziemnomorski"
+  }
+]
