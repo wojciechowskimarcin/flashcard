@@ -1,672 +1,1208 @@
 [
   {
-    "id": 0,
     "en": "astonish",
-    "pl": "zadziwić"
+    "pl": "zadziwić",
+    "s1_en": "The magician managed to astonish the entire audience with his tricks.",
+    "s1_pl": "Magik zdołał zaskoczyć całą publiczność swoimi sztuczkami.",
+    "s2_en": "It never fails to astonish me how quickly children learn new languages.",
+    "s2_pl": "Nigdy nie przestaje mnie zadziwić, jak szybko dzieci uczą się nowych języków.",
+    "id": 0
   },
   {
-    "id": 1,
     "en": "humbling",
-    "pl": "upokarzający"
+    "pl": "upokarzający",
+    "s1_en": "Losing to a complete beginner was a truly humbling experience for the champion.",
+    "s1_pl": "Przegrana z zupełnym nowicjuszem była naprawdę upokarzającym doświadczeniem dla mistrza.",
+    "s2_en": "Working with such talented colleagues has been a humbling reminder of how much I still have to learn.",
+    "s2_pl": "Praca z tak utalentowanymi kolegami była upokarzającym przypomnieniem, jak wiele jeszcze muszę się nauczyć.",
+    "id": 1
   },
   {
-    "id": 2,
     "en": "chunk of",
-    "pl": "kawałek"
+    "pl": "kawałek",
+    "s1_en": "She cut off a large chunk of bread and handed it to the hungry child.",
+    "s1_pl": "Odkroiła duży kawałek chleba i podała go głodnemu dziecku.",
+    "s2_en": "We spent a chunk of our holiday just relaxing on the beach.",
+    "s2_pl": "Spędziliśmy kawałek naszych wakacji po prostu relaksując się na plaży.",
+    "id": 2
   },
   {
-    "id": 3,
     "en": "in decline",
-    "pl": "w upadku"
+    "pl": "w upadku",
+    "s1_en": "The old mining town has been in decline since the factory closed ten years ago.",
+    "s1_pl": "Stare górnicze miasto jest w upadku odkąd fabryka zamknęła się dziesięć lat temu.",
+    "s2_en": "Experts warn that bee populations across Europe are in decline due to pesticides.",
+    "s2_pl": "Eksperci ostrzegają, że populacje pszczół w Europie są w upadku z powodu pestycydów.",
+    "id": 3
   },
   {
-    "id": 4,
     "en": "overexposed",
-    "pl": "prześwietlony"
+    "pl": "prześwietlony",
+    "s1_en": "The photograph was completely overexposed because she forgot to adjust the camera settings.",
+    "s1_pl": "Zdjęcie było całkowicie prześwietlone, bo zapomniała dostosować ustawienia aparatu.",
+    "s2_en": "After appearing on every talk show this month, the actor feels dangerously overexposed.",
+    "s2_pl": "Po pojawieniu się w każdym talk show w tym miesiącu aktor czuje się niebezpiecznie prześwietlony.",
+    "id": 4
   },
   {
-    "id": 5,
     "en": "vague",
-    "pl": "niejasny"
+    "pl": "niejasny",
+    "s1_en": "His answer was so vague that nobody in the room understood what he actually meant.",
+    "s1_pl": "Jego odpowiedź była tak niejasna, że nikt w pokoju nie rozumiał, co naprawdę miał na myśli.",
+    "s2_en": "She had only a vague memory of meeting him at the conference last year.",
+    "s2_pl": "Miała tylko niejasne wspomnienie spotkania go na konferencji w zeszłym roku.",
+    "id": 5
   },
   {
-    "id": 6,
     "en": "cohesion",
-    "pl": "spójność"
+    "pl": "spójność",
+    "s1_en": "Strong team cohesion is essential for completing complex projects on time.",
+    "s1_pl": "Silna spójność zespołu jest niezbędna do terminowego ukończenia złożonych projektów.",
+    "s2_en": "The essay lacked cohesion because the paragraphs didn't connect with each other logically.",
+    "s2_pl": "Esej nie miał spójności, ponieważ akapity nie łączyły się ze sobą logicznie.",
+    "id": 6
   },
   {
-    "id": 7,
     "en": "absolutely hooked",
-    "pl": "absolutnie uzależniony"
+    "pl": "absolutnie uzależniony",
+    "s1_en": "After watching the first episode, I was absolutely hooked on the new thriller series.",
+    "s1_pl": "Po obejrzeniu pierwszego odcinka byłem absolutnie uzależniony od nowego serialu thriller.",
+    "s2_en": "She became absolutely hooked on chess after her grandfather taught her the rules.",
+    "s2_pl": "Stała się absolutnie uzależniona od szachów po tym, jak dziadek nauczył ją zasad.",
+    "id": 7
   },
   {
-    "id": 8,
     "en": "mimic",
-    "pl": "imitować"
+    "pl": "imitować",
+    "s1_en": "Young children often mimic the behaviour and speech patterns of their parents.",
+    "s1_pl": "Małe dzieci często imitują zachowanie i wzorce mowy swoich rodziców.",
+    "s2_en": "The comedian could mimic the prime minister's voice so perfectly that people were fooled.",
+    "s2_pl": "Komik potrafił tak doskonale imitować głos premiera, że ludzie dali się nabrać.",
+    "id": 8
   },
   {
-    "id": 9,
     "en": "homicide",
-    "pl": "zabójstwo"
+    "pl": "zabójstwo",
+    "s1_en": "The detective was assigned to investigate the homicide that occurred downtown last night.",
+    "s1_pl": "Detektyw został przydzielony do badania zabójstwa, które miało miejsce w centrum miasta poprzedniej nocy.",
+    "s2_en": "The court ruled that the act was homicide committed in self-defence.",
+    "s2_pl": "Sąd orzekł, że czyn był zabójstwem popełnionym w samoobronie.",
+    "id": 9
   },
   {
-    "id": 10,
     "en": "wage",
-    "pl": "płaca"
+    "pl": "płaca",
+    "s1_en": "The government raised the minimum wage to help workers cover the rising cost of living.",
+    "s1_pl": "Rząd podniósł płacę minimalną, aby pomóc pracownikom pokryć rosnące koszty utrzymania.",
+    "s2_en": "Many employees wage a daily battle against stress and burnout in their jobs.",
+    "s2_pl": "Wielu pracowników toczy codzienną walkę ze stresem i wypaleniem w pracy.",
+    "id": 10
   },
   {
-    "id": 11,
     "en": "outskirt",
-    "pl": "obrzeża"
+    "pl": "obrzeża",
+    "s1_en": "They built a new shopping centre on the outskirt of the city where land was cheaper.",
+    "s1_pl": "Wybudowali nowe centrum handlowe na obrzeżach miasta, gdzie ziemia była tańsza.",
+    "s2_en": "The refugee camp was located on the outskirt of the town, far from the main services.",
+    "s2_pl": "Obóz dla uchodźców znajdował się na obrzeżach miasta, daleko od głównych usług.",
+    "id": 11
   },
   {
-    "id": 12,
     "en": "regrets it",
-    "pl": "żałuje tego"
+    "pl": "żałuje tego",
+    "s1_en": "He quit his stable job to chase his dream, but now he regrets it deeply.",
+    "s1_pl": "Rzucił stabilną pracę, żeby gonić za marzeniem, ale teraz głęboko tego żałuje.",
+    "s2_en": "She said something hurtful in anger and immediately regrets it.",
+    "s2_pl": "Powiedziała coś bolesnego w złości i natychmiast tego żałuje.",
+    "id": 12
   },
   {
-    "id": 13,
     "en": "superior",
-    "pl": "znakomity"
+    "pl": "znakomity",
+    "s1_en": "The new engine delivers superior performance compared to any previous model.",
+    "s1_pl": "Nowy silnik zapewnia znakomitą wydajność w porównaniu do jakiegokolwiek poprzedniego modelu.",
+    "s2_en": "His superior knowledge of local history made him the perfect guide for the tour.",
+    "s2_pl": "Jego znakomita znajomość lokalnej historii sprawiła, że był idealnym przewodnikiem na wycieczce.",
+    "id": 13
   },
   {
-    "id": 14,
     "en": "inevitable",
-    "pl": "nieunikniony"
+    "pl": "nieunikniony",
+    "s1_en": "After months of arguments, their break-up seemed completely inevitable to everyone around them.",
+    "s1_pl": "Po miesiącach kłótni ich rozstanie wydawało się wszystkim wokół nich całkowicie nieuniknione.",
+    "s2_en": "Change is inevitable in any growing organisation, and managers must learn to embrace it.",
+    "s2_pl": "Zmiana jest nieunikniona w każdej rozwijającej się organizacji i menedżerowie muszą nauczyć się ją akceptować.",
+    "id": 14
   },
   {
-    "id": 15,
-    "en": "backyard’s brawler",
-    "pl": "awanturnik z podwórka"
+    "en": "backyard's brawler",
+    "pl": "awanturnik z podwórka",
+    "s1_en": "Everyone feared the backyard's brawler who started fights at every neighbourhood party.",
+    "s1_pl": "Wszyscy bali się awanturnika z podwórka, który wszczynał bójki na każdej sąsiedzkiej imprezie.",
+    "s2_en": "From a backyard's brawler he became a professional boxer respected across the country.",
+    "s2_pl": "Z awanturnika z podwórka stał się profesjonalnym bokserem szanowanym w całym kraju.",
+    "id": 15
   },
   {
-    "id": 16,
     "en": "major",
-    "pl": "główny"
+    "pl": "główny",
+    "s1_en": "Pollution remains a major environmental challenge that governments must urgently address.",
+    "s1_pl": "Zanieczyszczenie pozostaje głównym wyzwaniem środowiskowym, które rządy muszą pilnie rozwiązać.",
+    "s2_en": "She played a major role in negotiating the peace agreement between the two countries.",
+    "s2_pl": "Odegrała główną rolę w negocjowaniu porozumienia pokojowego między dwoma krajami.",
+    "id": 16
   },
   {
-    "id": 17,
     "en": "as well",
-    "pl": "również"
+    "pl": "również",
+    "s1_en": "He speaks French fluently and knows German as well.",
+    "s1_pl": "Mówi płynnie po francusku i zna również język niemiecki.",
+    "s2_en": "The restaurant serves excellent pasta and the desserts are wonderful as well.",
+    "s2_pl": "Restauracja serwuje doskonały makaron i desery są również wspaniałe.",
+    "id": 17
   },
   {
-    "id": 18,
     "en": "strugle",
-    "pl": "walka"
+    "pl": "walka",
+    "s1_en": "The daily strugle to make ends meet was exhausting for the single mother.",
+    "s1_pl": "Codzienna walka o związanie końca z końcem była wyczerpująca dla samotnej matki.",
+    "s2_en": "His strugle with addiction lasted years before he finally found the strength to recover.",
+    "s2_pl": "Jego walka z uzależnieniem trwała lata, zanim w końcu znalazł siłę do wyzdrowienia.",
+    "id": 18
   },
   {
-    "id": 19,
     "en": "amused",
-    "pl": "rozbawiony"
+    "pl": "rozbawiony",
+    "s1_en": "The children were clearly amused by the clown's silly jokes and colourful costume.",
+    "s1_pl": "Dzieci były wyraźnie rozbawione głupimi żartami klauna i kolorowym kostiumem.",
+    "s2_en": "He looked amused when his cat knocked the glass off the table for the third time.",
+    "s2_pl": "Wyglądał na rozbawionego, gdy jego kot strącił szklankę ze stołu po raz trzeci.",
+    "id": 19
   },
   {
-    "id": 20,
     "en": "purpose",
-    "pl": "zamiar"
+    "pl": "zamiar",
+    "s1_en": "She left her corporate career with a clear purpose: to help underprivileged children.",
+    "s1_pl": "Opuściła korporacyjną karierę z jasnym zamiarem: pomagania dzieciom w trudnej sytuacji.",
+    "s2_en": "Every morning he meditates to clarify his purpose and set his intentions for the day.",
+    "s2_pl": "Każdego ranka medytuje, aby wyjaśnić swój zamiar i określić swoje intencje na dany dzień.",
+    "id": 20
   },
   {
-    "id": 21,
     "en": "afford",
-    "pl": "pozwalać"
+    "pl": "pozwalać",
+    "s1_en": "We simply cannot afford to ignore the warning signs of climate change any longer.",
+    "s1_pl": "Po prostu nie możemy sobie pozwalać na ignorowanie sygnałów ostrzegawczych zmian klimatycznych dłużej.",
+    "s2_en": "After saving for two years, they could finally afford to buy their first apartment.",
+    "s2_pl": "Po dwóch latach oszczędzania mogli w końcu pozwolić sobie na zakup pierwszego mieszkania.",
+    "id": 21
   },
   {
-    "id": 22,
     "en": "fairness",
-    "pl": "uczciwość"
+    "pl": "uczciwość",
+    "s1_en": "The judge was widely admired for her sense of fairness and impartiality.",
+    "s1_pl": "Sędzia była powszechnie podziwiana za poczucie uczciwości i bezstronności.",
+    "s2_en": "The children demanded fairness when dividing the cake into equal pieces.",
+    "s2_pl": "Dzieci domagały się uczciwości przy dzieleniu ciasta na równe kawałki.",
+    "id": 22
   },
   {
-    "id": 23,
     "en": "certainty",
-    "pl": "pewność"
+    "pl": "pewność",
+    "s1_en": "Nobody can predict the future with absolute certainty, no matter how smart they are.",
+    "s1_pl": "Nikt nie może przewidzieć przyszłości z absolutną pewnością, bez względu na to, jak jest mądry.",
+    "s2_en": "She spoke with such certainty that everyone in the room believed her immediately.",
+    "s2_pl": "Mówiła z taką pewnością, że wszyscy w pokoju natychmiast jej uwierzyli.",
+    "id": 23
   },
   {
-    "id": 24,
     "en": "osiągnąć",
-    "pl": "to achieve"
+    "pl": "to achieve",
+    "s1_en": "It takes years of hard work to osiągnąć true mastery in any skill.",
+    "s1_pl": "Potrzeba lat ciężkiej pracy, aby osiągnąć prawdziwe mistrzostwo w jakiejkolwiek umiejętności.",
+    "s2_en": "She set ambitious goals and was determined to osiągnąć every single one of them.",
+    "s2_pl": "Wyznaczyła ambitne cele i była zdeterminowana, aby osiągnąć każdy z nich.",
+    "id": 24
   },
   {
-    "id": 25,
     "en": "beeing",
-    "pl": "bycie"
+    "pl": "bycie",
+    "s1_en": "Beeing honest with yourself is the first step towards real personal growth.",
+    "s1_pl": "Bycie szczerym wobec siebie jest pierwszym krokiem do prawdziwego rozwoju osobistego.",
+    "s2_en": "She found that beeing organised saved her hours of stress every single week.",
+    "s2_pl": "Odkryła, że bycie zorganizowanym oszczędzało jej godziny stresu każdego tygodnia.",
+    "id": 25
   },
   {
-    "id": 26,
     "en": "sightseeing",
-    "pl": "zwiedzanie"
+    "pl": "zwiedzanie",
+    "s1_en": "They spent the first two days in Rome sightseeing and taking hundreds of photographs.",
+    "s1_pl": "Spędzili pierwsze dwa dni w Rzymie na zwiedzaniu i robieniu setek zdjęć.",
+    "s2_en": "Sightseeing in a foreign city is a wonderful way to learn about its history and culture.",
+    "s2_pl": "Zwiedzanie obcego miasta to wspaniały sposób na poznanie jego historii i kultury.",
+    "id": 26
   },
   {
-    "id": 27,
     "en": "graditiude",
-    "pl": "wdzięczność"
+    "pl": "wdzięczność",
+    "s1_en": "She expressed her graditiude to everyone who helped her during the difficult time.",
+    "s1_pl": "Wyraziła wdzięczność wszystkim, którzy pomogli jej w trudnym czasie.",
+    "s2_en": "A simple thank-you note can go a long way in showing genuine graditiude.",
+    "s2_pl": "Zwykła kartka z podziękowaniem może bardzo pomóc w okazaniu szczerej wdzięczności.",
+    "id": 27
   },
   {
-    "id": 28,
     "en": "self-confidence",
-    "pl": "pewność siebie"
+    "pl": "pewność siebie",
+    "s1_en": "Public speaking classes helped her build the self-confidence she had always lacked.",
+    "s1_pl": "Zajęcia z wystąpień publicznych pomogły jej zbudować pewność siebie, której zawsze jej brakowało.",
+    "s2_en": "Children develop self-confidence when parents encourage them to try new challenges.",
+    "s2_pl": "Dzieci rozwijają pewność siebie, gdy rodzice zachęcają je do podejmowania nowych wyzwań.",
+    "id": 28
   },
   {
-    "id": 29,
     "en": "pleased",
-    "pl": "zadowolony"
+    "pl": "zadowolony",
+    "s1_en": "The manager was pleased with the team's performance during the challenging quarter.",
+    "s1_pl": "Menedżer był zadowolony z wyników zespołu w tym wymagającym kwartale.",
+    "s2_en": "She was pleased to discover that her old friend had moved back to the same neighbourhood.",
+    "s2_pl": "Była zadowolona, odkrywając, że jej stara przyjaciółka wróciła do tej samej dzielnicy.",
+    "id": 29
   },
   {
-    "id": 30,
     "en": "bring up",
-    "pl": "wychować"
+    "pl": "wychować",
+    "s1_en": "It takes patience, love, and dedication to bring up a child in today's world.",
+    "s1_pl": "Wychowanie dziecka w dzisiejszym świecie wymaga cierpliwości, miłości i poświęcenia.",
+    "s2_en": "She wanted to bring up the issue of overtime pay at the next team meeting.",
+    "s2_pl": "Chciała poruszyć kwestię wynagrodzenia za nadgodziny na następnym spotkaniu zespołu.",
+    "id": 30
   },
   {
-    "id": 31,
     "en": "szacunek",
-    "pl": "respect"
+    "pl": "respect",
+    "s1_en": "Szacunek for others begins with listening carefully before you speak your own opinion.",
+    "s1_pl": "Szacunek dla innych zaczyna się od uważnego słuchania, zanim wyrazisz własną opinię.",
+    "s2_en": "Earning szacunek in a new workplace takes time and consistent professional behaviour.",
+    "s2_pl": "Zdobycie szacunku w nowym miejscu pracy wymaga czasu i konsekwentnego profesjonalnego zachowania.",
+    "id": 31
   },
   {
-    "id": 32,
     "en": "complain",
-    "pl": "narzekać"
+    "pl": "narzekać",
+    "s1_en": "Instead of complaining about the weather, they decided to make the most of their day indoors.",
+    "s1_pl": "Zamiast narzekać na pogodę, postanowili jak najlepiej wykorzystać dzień w domu.",
+    "s2_en": "He never complains about the long hours because he genuinely loves his work.",
+    "s2_pl": "Nigdy nie narzeka na długie godziny pracy, bo naprawdę kocha swoją pracę.",
+    "id": 32
   },
   {
-    "id": 33,
     "en": "grumpy",
-    "pl": "zrzędliwy"
+    "pl": "zrzędliwy",
+    "s1_en": "He is always grumpy in the morning until he has had his first cup of coffee.",
+    "s1_pl": "Zawsze jest zrzędliwy rano, dopóki nie wypije pierwszej filiżanki kawy.",
+    "s2_en": "The grumpy old neighbour surprised everyone by helping a child find her lost cat.",
+    "s2_pl": "Zrzędliwy stary sąsiad zaskoczył wszystkich, pomagając dziecku znaleźć zaginionego kota.",
+    "id": 33
   },
   {
-    "id": 34,
     "en": "supervisor",
-    "pl": "kierownik"
+    "pl": "kierownik",
+    "s1_en": "The supervisor reviewed all the completed reports before sending them to the director.",
+    "s1_pl": "Kierownik przejrzał wszystkie ukończone raporty przed wysłaniem ich do dyrektora.",
+    "s2_en": "She approached her supervisor to discuss the possibility of working from home two days a week.",
+    "s2_pl": "Podeszła do swojego kierownika, aby omówić możliwość pracy z domu dwa dni w tygodniu.",
+    "id": 34
   },
   {
-    "id": 35,
     "en": "gotta admit",
-    "pl": "muszę przyznać"
+    "pl": "muszę przyznać",
+    "s1_en": "I gotta admit that the new restaurant downtown makes the best pizza I have ever eaten.",
+    "s1_pl": "Muszę przyznać, że nowa restauracja w centrum miasta robi najlepszą pizzę, jaką kiedykolwiek jadłem.",
+    "s2_en": "You gotta admit that she handled the difficult situation with impressive calm and skill.",
+    "s2_pl": "Musisz przyznać, że poradziła sobie z trudną sytuacją z imponującym spokojem i umiejętnością.",
+    "id": 35
   },
   {
-    "id": 36,
     "en": "courageous",
-    "pl": "odważny"
+    "pl": "odważny",
+    "s1_en": "The courageous firefighter ran into the burning building to save a trapped family.",
+    "s1_pl": "Odważny strażak wbiegł do płonącego budynku, aby uratować uwięzioną rodzinę.",
+    "s2_en": "It was courageous of her to speak out against injustice when everyone else stayed silent.",
+    "s2_pl": "Z jej strony było odważne, że zabrała głos przeciwko niesprawiedliwości, gdy wszyscy inni milczeli.",
+    "id": 36
   },
   {
-    "id": 37,
     "en": "involve",
-    "pl": "zaangażować"
+    "pl": "zaangażować",
+    "s1_en": "The new project will involve close collaboration between three different departments.",
+    "s1_pl": "Nowy projekt będzie wymagał ścisłej współpracy trzech różnych działów.",
+    "s2_en": "Try to involve your children in household decisions to teach them responsibility early.",
+    "s2_pl": "Staraj się zaangażować swoje dzieci w decyzje dotyczące domu, aby wcześnie nauczyć je odpowiedzialności.",
+    "id": 37
   },
   {
-    "id": 38,
     "en": "confidence",
-    "pl": "zaufanie"
+    "pl": "zaufanie",
+    "s1_en": "Years of practice gave her the confidence to perform in front of thousands of people.",
+    "s1_pl": "Lata ćwiczeń dały jej zaufanie do siebie, by występować przed tysiącami ludzi.",
+    "s2_en": "Building confidence between business partners requires transparency and consistent honesty.",
+    "s2_pl": "Budowanie zaufania między partnerami biznesowymi wymaga przejrzystości i konsekwentnej uczciwości.",
+    "id": 38
   },
   {
-    "id": 39,
     "en": "mention",
-    "pl": "wzmianka"
+    "pl": "wzmianka",
+    "s1_en": "He forgot to mention that the meeting had been rescheduled to Thursday afternoon.",
+    "s1_pl": "Zapomniał wspomnieć, że spotkanie zostało przełożone na czwartkowe popołudnie.",
+    "s2_en": "There was a brief mention of the new policy in the company newsletter last week.",
+    "s2_pl": "W zeszłotygodniowym biuletynie firmowym była krótka wzmianka o nowej polityce.",
+    "id": 39
   },
   {
-    "id": 40,
     "en": "reclaim",
-    "pl": "odzyskać"
+    "pl": "odzyskać",
+    "s1_en": "After years abroad, she returned home to reclaim her place in the local community.",
+    "s1_pl": "Po latach za granicą wróciła do domu, aby odzyskać swoje miejsce w lokalnej społeczności.",
+    "s2_en": "The city launched a project to reclaim abandoned industrial land for public parks.",
+    "s2_pl": "Miasto uruchomiło projekt, aby odzyskać opuszczone tereny przemysłowe z przeznaczeniem na parki publiczne.",
+    "id": 40
   },
   {
-    "id": 41,
     "en": "clutches of mighty enemy",
-    "pl": "szpony potężnego wroga"
+    "pl": "szpony potężnego wroga",
+    "s1_en": "The hero escaped the clutches of mighty enemy only through courage and quick thinking.",
+    "s1_pl": "Bohater uciekł ze szponów potężnego wroga tylko dzięki odwadze i szybkiemu myśleniu.",
+    "s2_en": "The small nation struggled for decades to free itself from the clutches of mighty enemy.",
+    "s2_pl": "Małe państwo walczyło przez dziesięciolecia, aby uwolnić się ze szponów potężnego wroga.",
+    "id": 41
   },
   {
-    "id": 42,
     "en": "lathe",
-    "pl": "tokarka"
+    "pl": "tokarka",
+    "s1_en": "The craftsman used a lathe to carve a perfect wooden bowl from a single block.",
+    "s1_pl": "Rzemieślnik użył tokarki, aby wyrzeźbić idealną drewnianą miskę z jednego bloku.",
+    "s2_en": "Learning to operate a lathe safely is the first skill taught in the metalworking class.",
+    "s2_pl": "Nauka bezpiecznej obsługi tokarki jest pierwszą umiejętnością nauczaną na zajęciach z obróbki metali.",
+    "id": 42
   },
   {
-    "id": 43,
     "en": "admire",
-    "pl": "podziwiać"
+    "pl": "podziwiać",
+    "s1_en": "I deeply admire people who dedicate their lives to helping others without expecting reward.",
+    "s1_pl": "Głęboko podziwiam ludzi, którzy poświęcają swoje życie pomaganiu innym bez oczekiwania nagrody.",
+    "s2_en": "Tourists from around the world come to admire the breathtaking mountain scenery.",
+    "s2_pl": "Turyści z całego świata przyjeżdżają podziwiać zapierające dech w piersiach górskie krajobrazy.",
+    "id": 43
   },
   {
-    "id": 44,
     "en": "mantaince",
-    "pl": "konserwacja"
+    "pl": "konserwacja",
+    "s1_en": "Regular mantaince of your car prevents expensive breakdowns and extends its lifespan.",
+    "s1_pl": "Regularna konserwacja samochodu zapobiega kosztownym awariom i wydłuża jego żywotność.",
+    "s2_en": "The old bridge required urgent mantaince after the engineers spotted dangerous cracks.",
+    "s2_pl": "Stary most wymagał pilnej konserwacji po tym, jak inżynierowie zauważyli niebezpieczne pęknięcia.",
+    "id": 44
   },
   {
-    "id": 45,
     "en": "concerned",
-    "pl": "zainteresowany"
+    "pl": "zainteresowany",
+    "s1_en": "The doctor was concerned about the patient's rising blood pressure and ordered more tests.",
+    "s1_pl": "Lekarz był zainteresowany narastającym ciśnieniem krwi pacjenta i zlecił więcej badań.",
+    "s2_en": "Parents should be concerned when their child suddenly loses interest in favourite activities.",
+    "s2_pl": "Rodzice powinni być zainteresowani, gdy ich dziecko nagle traci zainteresowanie ulubionymi zajęciami.",
+    "id": 45
   },
   {
-    "id": 46,
     "en": "scavenger",
-    "pl": "zamiatacz"
+    "pl": "zamiatacz",
+    "s1_en": "The scavenger hunted through the rubbish bins looking for anything valuable to sell.",
+    "s1_pl": "Zamiatacz przeszukiwał pojemniki na śmieci, szukając czegoś wartościowego do sprzedania.",
+    "s2_en": "Vultures are nature's scavengers, cleaning up dead animals from the landscape.",
+    "s2_pl": "Sępy są naturalnymi zamiataczami, oczyszczając krajobraz z martwych zwierząt.",
+    "id": 46
   },
   {
-    "id": 47,
     "en": "disolated",
-    "pl": "odizolowany"
+    "pl": "odizolowany",
+    "s1_en": "After the storm, the village was completely disolated from the rest of the region.",
+    "s1_pl": "Po burzy wioska była całkowicie odizolowana od reszty regionu.",
+    "s2_en": "She felt disolated from her colleagues after moving to the remote home office.",
+    "s2_pl": "Czuła się odizolowana od współpracowników po przejściu do odległego biura domowego.",
+    "id": 47
   },
   {
-    "id": 48,
     "en": "rigid",
-    "pl": "sztywny"
+    "pl": "sztywny",
+    "s1_en": "The rigid metal frame of the bridge held firm even during the powerful earthquake.",
+    "s1_pl": "Sztywna metalowa rama mostu utrzymała się mocno nawet podczas silnego trzęsienia ziemi.",
+    "s2_en": "His rigid approach to the schedule left no room for creativity or spontaneous ideas.",
+    "s2_pl": "Jego sztywne podejście do harmonogramu nie pozostawiało miejsca na kreatywność ani spontaniczne pomysły.",
+    "id": 48
   },
   {
-    "id": 49,
     "en": "discourage",
-    "pl": "zniechęcać"
+    "pl": "zniechęcać",
+    "s1_en": "A few early failures should never discourage you from pursuing your long-term goals.",
+    "s1_pl": "Kilka wczesnych niepowodzeń nigdy nie powinno cię zniechęcać do dążenia do długoterminowych celów.",
+    "s2_en": "The harsh weather conditions did not discourage the climbers from reaching the summit.",
+    "s2_pl": "Trudne warunki pogodowe nie zniechęciły wspinaczy do dotarcia na szczyt.",
+    "id": 49
   },
   {
-    "id": 50,
     "en": "rearing",
-    "pl": "hodowanie"
+    "pl": "hodowanie",
+    "s1_en": "The rearing of livestock requires daily attention, dedication, and a deep knowledge of animal needs.",
+    "s1_pl": "Hodowanie zwierząt gospodarskich wymaga codziennej uwagi, poświęcenia i głębokiej wiedzy o potrzebach zwierząt.",
+    "s2_en": "Rearing children in a bilingual household gives them a significant advantage later in life.",
+    "s2_pl": "Hodowanie dzieci w dwujęzycznym domu daje im znaczną przewagę w późniejszym życiu.",
+    "id": 50
   },
   {
-    "id": 51,
     "en": "weakling",
-    "pl": "słabeusz"
+    "pl": "słabeusz",
+    "s1_en": "They used to call him a weakling at school, but he grew up to become a champion athlete.",
+    "s1_pl": "W szkole nazywali go słabeuszem, ale wyrósł na wybitnego sportowca.",
+    "s2_en": "Asking for help is not a sign of being a weakling — it shows wisdom and self-awareness.",
+    "s2_pl": "Proszenie o pomoc nie jest oznaką bycia słabeuszem — świadczy o mądrości i samoświadomości.",
+    "id": 51
   },
   {
-    "id": 52,
     "en": "diversity",
-    "pl": "różnorodność"
+    "pl": "różnorodność",
+    "s1_en": "The company actively promotes diversity in the workplace by hiring people from different backgrounds.",
+    "s1_pl": "Firma aktywnie promuje różnorodność w miejscu pracy, zatrudniając ludzi z różnych środowisk.",
+    "s2_en": "The biodiversity of the rainforest is extraordinary, with thousands of unique plant and animal species.",
+    "s2_pl": "Różnorodność biologiczna lasów deszczowych jest niezwykła, z tysiącami unikalnych gatunków roślin i zwierząt.",
+    "id": 52
   },
   {
-    "id": 53,
     "en": "orgin",
-    "pl": "pochodzenie"
+    "pl": "pochodzenie",
+    "s1_en": "The orgin of the mysterious artefact was traced back to an ancient Egyptian civilisation.",
+    "s1_pl": "Pochodzenie tajemniczego artefaktu dało się wyśledzić do starożytnej egipskiej cywilizacji.",
+    "s2_en": "She was proud of her orgin and always celebrated her home country's traditions.",
+    "s2_pl": "Była dumna ze swojego pochodzenia i zawsze świętowała tradycje swojego kraju ojczystego.",
+    "id": 53
   },
   {
-    "id": 54,
     "en": "breed",
-    "pl": "rasa"
+    "pl": "rasa",
+    "s1_en": "The golden retriever is a popular breed known for its friendly and gentle temperament.",
+    "s1_pl": "Golden retriever to popularna rasa znana z przyjaznego i łagodnego temperamentu.",
+    "s2_en": "Difficult circumstances can either break a person or breed extraordinary strength and resilience.",
+    "s2_pl": "Trudne okoliczności mogą albo złamać człowieka, albo wyhodować niezwykłą siłę i odporność.",
+    "id": 54
   },
   {
-    "id": 55,
     "en": "govern",
-    "pl": "rządzić"
+    "pl": "rządzić",
+    "s1_en": "In a democracy, elected representatives govern the country on behalf of the citizens.",
+    "s1_pl": "W demokracji wybrani przedstawiciele rządzą krajem w imieniu obywateli.",
+    "s2_en": "Strict rules govern the use of chemicals in food production to protect consumer safety.",
+    "s2_pl": "Surowe zasady regulują stosowanie chemikaliów w produkcji żywności w celu ochrony bezpieczeństwa konsumentów.",
+    "id": 55
   },
   {
-    "id": 56,
     "en": "throughout the day",
-    "pl": "przez cały dzień"
+    "pl": "przez cały dzień",
+    "s1_en": "She sipped water throughout the day to stay hydrated during the summer heatwave.",
+    "s1_pl": "Przez cały dzień sączyła wodę, aby pozostać nawodnioną podczas letnich upałów.",
+    "s2_en": "The noise from the construction site continued throughout the day without any break.",
+    "s2_pl": "Hałas z placu budowy trwał przez cały dzień bez żadnej przerwy.",
+    "id": 56
   },
   {
-    "id": 57,
     "en": "resigned to",
-    "pl": "zrezygnował z"
+    "pl": "zrezygnował z",
+    "s1_en": "After years of fighting the bureaucracy, he became resigned to the idea that nothing would change.",
+    "s1_pl": "Po latach walki z biurokracją pogodził się z myślą, że nic się nie zmieni.",
+    "s2_en": "She was resigned to spending another holiday alone after her plans fell through again.",
+    "s2_pl": "Pogodziła się z kolejnymi świętami spędzonymi samotnie po tym, jak jej plany znów się nie powiodły.",
+    "id": 57
   },
   {
-    "id": 58,
     "en": "come through",
-    "pl": "przeciekać"
+    "pl": "przeciekać",
+    "s1_en": "Water started to come through the ceiling after heavy rain damaged the old roof.",
+    "s1_pl": "Woda zaczęła przeciekać przez sufit po tym, jak ciężki deszcz uszkodził stary dach.",
+    "s2_en": "Despite all the difficulties, I knew that she would come through and succeed in the end.",
+    "s2_pl": "Pomimo wszystkich trudności wiedziałem, że sobie poradzi i w końcu odniesie sukces.",
+    "id": 58
   },
   {
-    "id": 59,
     "en": "attend",
-    "pl": "brać udział"
+    "pl": "brać udział",
+    "s1_en": "All senior managers are required to attend the annual strategy conference in April.",
+    "s1_pl": "Wszyscy starsi menedżerowie są zobowiązani do brania udziału w corocznej konferencji strategicznej w kwietniu.",
+    "s2_en": "She decided to attend evening classes to improve her Spanish before the holiday.",
+    "s2_pl": "Postanowiła brać udział w wieczornych zajęciach, aby poprawić swój hiszpański przed wakacjami.",
+    "id": 59
   },
   {
-    "id": 60,
     "en": "attendance",
-    "pl": "frekwencja"
+    "pl": "frekwencja",
+    "s1_en": "Attendance at the final lecture was surprisingly low despite the important exam next week.",
+    "s1_pl": "Frekwencja na ostatnim wykładzie była zaskakująco niska, mimo ważnego egzaminu w przyszłym tygodniu.",
+    "s2_en": "The concert broke all records with an attendance of over fifty thousand fans.",
+    "s2_pl": "Koncert pobił wszelkie rekordy z frekwencją ponad pięćdziesięciu tysięcy fanów.",
+    "id": 60
   },
   {
-    "id": 61,
     "en": "Recharge",
-    "pl": "Doładuj"
+    "pl": "Doładuj",
+    "s1_en": "She spent the weekend at a quiet cabin to recharge her batteries after an exhausting project.",
+    "s1_pl": "Spędziła weekend w cichej chatce, aby doładować baterie po wyczerpującym projekcie.",
+    "s2_en": "Remember to recharge your phone before the long flight so you have entertainment.",
+    "s2_pl": "Pamiętaj, aby doładować telefon przed długim lotem, żebyś miał rozrywkę.",
+    "id": 61
   },
   {
-    "id": 62,
     "en": "rare",
-    "pl": "rzadki"
+    "pl": "rzadki",
+    "s1_en": "The museum acquired a rare medieval manuscript that historians had been seeking for decades.",
+    "s1_pl": "Muzeum nabyło rzadki średniowieczny rękopis, którego historycy poszukiwali od dziesięcioleci.",
+    "s2_en": "It is rare to find someone who is equally skilled at both mathematics and creative writing.",
+    "s2_pl": "Rzadko można spotkać kogoś, kto jest jednakowo uzdolniony zarówno w matematyce, jak i pisaniu kreatywnym.",
+    "id": 62
   },
   {
-    "id": 63,
     "en": "racoon",
-    "pl": "szop"
+    "pl": "szop",
+    "s1_en": "A racoon knocked over our rubbish bin last night and scattered food all over the garden.",
+    "s1_pl": "Szop przewrócił wczoraj w nocy nasz kosz na śmieci i rozrzucił jedzenie po całym ogrodzie.",
+    "s2_en": "The children were delighted to spot a racoon washing its food in the stream.",
+    "s2_pl": "Dzieci były zachwycone, gdy zobaczyły szopa myjącego jedzenie w strumieniu.",
+    "id": 63
   },
   {
-    "id": 64,
     "en": "threat",
-    "pl": "zagrożenie"
+    "pl": "zagrożenie",
+    "s1_en": "Cyber attacks are now considered the greatest threat to national security in many countries.",
+    "s1_pl": "Cyberataki są teraz uważane za największe zagrożenie dla bezpieczeństwa narodowego w wielu krajach.",
+    "s2_en": "The politician received a serious threat and was immediately assigned a bodyguard.",
+    "s2_pl": "Polityk otrzymał poważne zagrożenie i natychmiast przydzielono mu ochroniarza.",
+    "id": 64
   },
   {
-    "id": 65,
     "en": "thread",
-    "pl": "nitka"
+    "pl": "nitka",
+    "s1_en": "She carefully pulled the loose thread from her sweater to prevent it from unravelling further.",
+    "s1_pl": "Ostrożnie wyciągnęła luźną nitkę ze swetra, żeby zapobiec dalszemu pruciu.",
+    "s2_en": "The detective followed every thread of the investigation until the truth was finally revealed.",
+    "s2_pl": "Detektyw podążał za każdą nitką dochodzenia, aż prawda w końcu wyszła na jaw.",
+    "id": 65
   },
   {
-    "id": 66,
     "en": "gained",
-    "pl": "zdobyty"
+    "pl": "zdobyty",
+    "s1_en": "The experience gained during the internship proved invaluable when she applied for a full-time position.",
+    "s1_pl": "Doświadczenie zdobyte podczas stażu okazało się nieocenione, gdy ubiegała się o etat.",
+    "s2_en": "He had gained a reputation as one of the most reliable engineers in the company.",
+    "s2_pl": "Zdobył reputację jednego z najbardziej niezawodnych inżynierów w firmie.",
+    "id": 66
   },
   {
-    "id": 67,
     "en": "gain",
-    "pl": "osiągać"
+    "pl": "osiągać",
+    "s1_en": "Regular exercise can help you gain strength, improve your mood, and boost your overall health.",
+    "s1_pl": "Regularne ćwiczenia mogą pomóc ci osiągać siłę, poprawiać nastrój i wzmacniać ogólne zdrowie.",
+    "s2_en": "The company expects to gain significant market share following the launch of the new product.",
+    "s2_pl": "Firma spodziewa się osiągać znaczący udział w rynku po wprowadzeniu nowego produktu.",
+    "id": 67
   },
   {
-    "id": 68,
     "en": "obscure",
-    "pl": "niejasny"
+    "pl": "niejasny",
+    "s1_en": "The instructions in the manual were so obscure that even the technician could not understand them.",
+    "s1_pl": "Instrukcje w podręczniku były tak niejasne, że nawet technik nie mógł ich zrozumieć.",
+    "s2_en": "He specialises in obscure medieval poetry that very few modern scholars have studied.",
+    "s2_pl": "Specjalizuje się w niejasnej średniowiecznej poezji, którą bardzo niewielu współczesnych uczonych badało.",
+    "id": 68
   },
   {
-    "id": 69,
     "en": "permit",
-    "pl": "zezwolenie"
+    "pl": "zezwolenie",
+    "s1_en": "You need a special permit to park in the restricted zone near the government building.",
+    "s1_pl": "Potrzebujesz specjalnego zezwolenia, aby parkować w strefie ograniczonej w pobliżu budynku rządowego.",
+    "s2_en": "The weather conditions did not permit the rescue team to fly the helicopter into the mountains.",
+    "s2_pl": "Warunki pogodowe nie pozwalały zespołowi ratunkowemu na lot helikopterem w góry.",
+    "id": 69
   },
   {
-    "id": 70,
     "en": "mysterious",
-    "pl": "tajemniczy"
+    "pl": "tajemniczy",
+    "s1_en": "A mysterious stranger arrived in town on a rainy evening and checked into the old hotel.",
+    "s1_pl": "Tajemniczy nieznajomy przybył do miasta pewnego deszczowego wieczoru i zameldował się w starym hotelu.",
+    "s2_en": "Scientists are still investigating the mysterious lights that appear over the lake each winter.",
+    "s2_pl": "Naukowcy nadal badają tajemnicze światła, które pojawiają się nad jeziorem każdej zimy.",
+    "id": 70
   },
   {
-    "id": 71,
     "en": "preserved",
-    "pl": "zakonserwowany"
+    "pl": "zakonserwowany",
+    "s1_en": "The ancient wooden ship was remarkably well preserved in the cold mud of the harbour floor.",
+    "s1_pl": "Starożytny drewniany statek był niezwykle dobrze zakonserwowany w zimnym mule dna portu.",
+    "s2_en": "Her grandmother's letters were carefully preserved in a wooden box in the attic.",
+    "s2_pl": "Listy jej babci były starannie zakonserwowane w drewnianej skrzynce na strychu.",
+    "id": 71
   },
   {
-    "id": 72,
     "en": "preserve",
-    "pl": "utrzymywać"
+    "pl": "utrzymywać",
+    "s1_en": "We must all take action to preserve the natural habitats of endangered species.",
+    "s1_pl": "Wszyscy musimy działać, aby utrzymywać naturalne siedliska zagrożonych gatunków.",
+    "s2_en": "Salt was traditionally used to preserve food before the invention of refrigeration.",
+    "s2_pl": "Sól była tradycyjnie używana do utrzymywania żywności przed wynalezieniem chłodzenia.",
+    "id": 72
   },
   {
-    "id": 73,
     "en": "relief",
-    "pl": "ulga"
+    "pl": "ulga",
+    "s1_en": "She let out a long sigh of relief when she heard that the operation had been successful.",
+    "s1_pl": "Wydała długie westchnienie ulgi, gdy usłyszała, że operacja zakończyła się sukcesem.",
+    "s2_en": "The cooling rain brought much-needed relief after weeks of unbearable summer heat.",
+    "s2_pl": "Chłodny deszcz przyniósł bardzo potrzebną ulgę po tygodniach nieznośnych letnich upałów.",
+    "id": 73
   },
   {
-    "id": 74,
     "en": "raise",
-    "pl": "wznosić"
+    "pl": "wznosić",
+    "s1_en": "The workers used a crane to raise the heavy steel beams into position on the new building.",
+    "s1_pl": "Robotnicy użyli dźwigu, aby wznosić ciężkie stalowe belki na miejsce w nowym budynku.",
+    "s2_en": "The charity aims to raise one million pounds to build schools in rural communities.",
+    "s2_pl": "Organizacja charytatywna ma na celu zebranie miliona funtów na budowę szkół w wiejskich społecznościach.",
+    "id": 74
   },
   {
-    "id": 75,
     "en": "descending order",
-    "pl": "kolejność malejąca"
+    "pl": "kolejność malejąca",
+    "s1_en": "Please arrange the list of sales figures in descending order from highest to lowest.",
+    "s1_pl": "Proszę ułożyć listę wyników sprzedaży w kolejności malejącej od najwyższego do najniższego.",
+    "s2_en": "The runners crossed the finish line in descending order of their qualifying times.",
+    "s2_pl": "Biegacze przekroczyli linię mety w kolejności malejącej zgodnie z ich czasami kwalifikacyjnymi.",
+    "id": 75
   },
   {
-    "id": 76,
     "en": "regret",
-    "pl": "żal"
+    "pl": "żal",
+    "s1_en": "He expressed deep regret for the hurtful words he had spoken during the argument.",
+    "s1_pl": "Wyraził głęboki żal z powodu bolesnych słów, które wypowiedział podczas kłótni.",
+    "s2_en": "Live fully every day so that you have no regret when you look back on your life.",
+    "s2_pl": "Żyj w pełni każdego dnia, żebyś nie miał żalu, gdy spojrzysz wstecz na swoje życie.",
+    "id": 76
   },
   {
-    "id": 77,
     "en": "Descending",
-    "pl": "Zstępujący"
+    "pl": "Zstępujący",
+    "s1_en": "The descending path through the forest was steep and covered in slippery wet leaves.",
+    "s1_pl": "Zstępująca ścieżka przez las była stroma i pokryta śliskimi mokrymi liśćmi.",
+    "s2_en": "The melody followed a descending scale that gave the piece a melancholic, emotional feeling.",
+    "s2_pl": "Melodia podążała za zstępującą skalą, co nadawało utworowi melancholijne, emocjonalne brzmienie.",
+    "id": 77
   },
   {
-    "id": 78,
     "en": "muttering",
-    "pl": "mamroczący"
+    "pl": "mamroczący",
+    "s1_en": "He walked away from the argument muttering something under his breath that nobody could hear.",
+    "s1_pl": "Odszedł od kłótni, mamrocząc coś pod nosem, czego nikt nie mógł usłyszeć.",
+    "s2_en": "She could hear the old man muttering to himself as he sorted through his papers.",
+    "s2_pl": "Mogła słyszeć starszego mężczyznę mamroczącego do siebie, gdy przeglądał swoje papiery.",
+    "id": 78
   },
   {
-    "id": 79,
     "en": "Regardless",
-    "pl": "Mimo wszystko"
+    "pl": "Mimo wszystko",
+    "s1_en": "Regardless of the outcome, she was proud of herself for having the courage to try.",
+    "s1_pl": "Mimo wszystko była z siebie dumna, że miała odwagę spróbować.",
+    "s2_en": "The team continued working regardless of the heavy rain and difficult conditions outside.",
+    "s2_pl": "Zespół kontynuował pracę mimo wszystko, niezależnie od ulewnego deszczu i trudnych warunków na zewnątrz.",
+    "id": 79
   },
   {
-    "id": 80,
     "en": "deceive",
-    "pl": "zwodzić"
+    "pl": "zwodzić",
+    "s1_en": "He tried to deceive the customs officer by hiding the expensive jewellery in his suitcase.",
+    "s1_pl": "Próbował zwodzić celnika, chowając drogie biżuterię w walizce.",
+    "s2_en": "The advertisement was designed to deceive consumers into thinking the product was healthier than it is.",
+    "s2_pl": "Reklama została zaprojektowana, aby zwodzić konsumentów, każąc im myśleć, że produkt jest zdrowszy niż jest.",
+    "id": 80
   },
   {
-    "id": 81,
     "en": "raised me",
-    "pl": "wychował mnie"
+    "pl": "wychował mnie",
+    "s1_en": "My grandmother raised me after my parents moved abroad for work when I was very young.",
+    "s1_pl": "Moja babcia wychowała mnie po tym, jak moi rodzice wyjechali za granicę do pracy, gdy byłem bardzo mały.",
+    "s2_en": "The values that raised me have guided every major decision I have made in my adult life.",
+    "s2_pl": "Wartości, które mnie wychowały, kierowały każdą ważną decyzją, którą podjąłem w dorosłym życiu.",
+    "id": 81
   },
   {
-    "id": 82,
     "en": "retrieve",
-    "pl": "odzyskać"
+    "pl": "odzyskać",
+    "s1_en": "The dog was trained to retrieve the ball from the water and bring it back to its owner.",
+    "s1_pl": "Pies był szkolony, aby odzyskiwać piłkę z wody i przynosić ją swojemu właścicielowi.",
+    "s2_en": "She managed to retrieve the deleted files using a professional data recovery programme.",
+    "s2_pl": "Udało jej się odzyskać usunięte pliki za pomocą profesjonalnego programu do odzyskiwania danych.",
+    "id": 82
   },
   {
-    "id": 83,
     "en": "reach",
-    "pl": "dotrzeć"
+    "pl": "dotrzeć",
+    "s1_en": "After eight hours of climbing, they finally managed to reach the top of the mountain.",
+    "s1_pl": "Po ośmiu godzinach wspinaczki udało im się w końcu dotrzeć na szczyt góry.",
+    "s2_en": "The charity hopes to reach thousands of vulnerable families with its new support programme.",
+    "s2_pl": "Organizacja charytatywna ma nadzieję dotrzeć do tysięcy bezbronnych rodzin dzięki nowemu programowi wsparcia.",
+    "id": 83
   },
   {
-    "id": 84,
     "en": "reach",
-    "pl": "zasięg"
+    "pl": "zasięg",
+    "s1_en": "Social media has expanded the reach of small businesses far beyond their local communities.",
+    "s1_pl": "Media społecznościowe rozszerzyły zasięg małych firm daleko poza ich lokalne społeczności.",
+    "s2_en": "The organisation's global reach allows it to respond quickly to disasters anywhere in the world.",
+    "s2_pl": "Globalny zasięg organizacji pozwala jej szybko reagować na katastrofy wszędzie na świecie.",
+    "id": 84
   },
   {
-    "id": 85,
     "en": "ceased",
-    "pl": "przerwany"
+    "pl": "przerwany",
+    "s1_en": "All construction work ceased immediately when the workers discovered ancient Roman ruins beneath the ground.",
+    "s1_pl": "Wszystkie prace budowlane zostały natychmiast przerwane, gdy robotnicy odkryli starożytne rzymskie ruiny pod ziemią.",
+    "s2_en": "The fire alarm ceased after the building was confirmed to be completely safe.",
+    "s2_pl": "Alarm pożarowy został przerwany po potwierdzeniu, że budynek jest całkowicie bezpieczny.",
+    "id": 85
   },
   {
-    "id": 86,
     "en": "shrill",
-    "pl": "przenikliwy"
+    "pl": "przenikliwy",
+    "s1_en": "The shrill sound of the smoke alarm woke everyone in the house at three in the morning.",
+    "s1_pl": "Przenikliwy dźwięk alarmu pożarowego obudził wszystkich w domu o trzeciej w nocy.",
+    "s2_en": "The children's shrill laughter echoed through the park on that bright sunny afternoon.",
+    "s2_pl": "Przenikliwy śmiech dzieci odbijał się echem w parku tego jasnego słonecznego popołudnia.",
+    "id": 86
   },
   {
-    "id": 87,
     "en": "fierce",
-    "pl": "zaciekły"
+    "pl": "zaciekły",
+    "s1_en": "There was fierce competition between the two companies for the government defence contract.",
+    "s1_pl": "Była zaciekła rywalizacja między dwiema firmami o rządowy kontrakt obronny.",
+    "s2_en": "The fierce storm lasted for three days and caused widespread flooding across the region.",
+    "s2_pl": "Zaciekła burza trwała trzy dni i spowodowała rozległe powodzie w całym regionie.",
+    "id": 87
   },
   {
-    "id": 88,
     "en": "fainter",
-    "pl": "słabszy"
+    "pl": "słabszy",
+    "s1_en": "As the music grew fainter, she realised the band had moved to the other side of the park.",
+    "s1_pl": "Gdy muzyka stawała się słabsza, zdała sobie sprawę, że zespół przeniósł się na drugą stronę parku.",
+    "s2_en": "The signal became fainter as the submarine descended deeper into the ocean.",
+    "s2_pl": "Sygnał stawał się słabszy, gdy łódź podwodna schodziła coraz głębiej w ocean.",
+    "id": 88
   },
   {
-    "id": 89,
     "en": "faint",
-    "pl": "mdleć"
+    "pl": "mdleć",
+    "s1_en": "She began to faint from the intense heat and had to sit down immediately in the shade.",
+    "s1_pl": "Zaczęła mdleć od intensywnego upału i musiała natychmiast usiąść w cieniu.",
+    "s2_en": "There was only a faint smell of smoke left in the room after they opened all the windows.",
+    "s2_pl": "Po otwarciu wszystkich okien w pokoju pozostał tylko słaby zapach dymu.",
+    "id": 89
   },
   {
-    "id": 90,
     "en": "amiss",
-    "pl": "źle"
+    "pl": "źle",
+    "s1_en": "Something seemed amiss the moment she entered the house and found all the lights turned off.",
+    "s1_pl": "Coś wydawało się nie tak w chwili, gdy weszła do domu i znalazła wszystkie światła zgaszone.",
+    "s2_en": "He sensed immediately that something was amiss when his colleague refused to meet his gaze.",
+    "s2_pl": "Natychmiast wyczuł, że coś jest źle, gdy jego kolega odmówił spotkania jego wzroku.",
+    "id": 90
   },
   {
-    "id": 91,
     "en": "ill",
-    "pl": "chory"
+    "pl": "chory",
+    "s1_en": "She stayed home from work after falling ill with a severe cold and high fever.",
+    "s1_pl": "Została w domu z pracy po tym, jak zachorowała na silne przeziębienie i wysoką gorączkę.",
+    "s2_en": "The company suffered ill effects from the poor economic decisions made by its previous leadership.",
+    "s2_pl": "Firma doznała złych skutków z powodu złych decyzji ekonomicznych podjętych przez poprzednie kierownictwo.",
+    "id": 91
   },
   {
-    "id": 92,
     "en": "leaping",
-    "pl": "skaczący"
+    "pl": "skaczący",
+    "s1_en": "The leaping dolphins alongside the boat delighted all the passengers on the morning cruise.",
+    "s1_pl": "Skaczące delfiny wzdłuż łodzi zachwyciły wszystkich pasażerów podczas porannego rejsu.",
+    "s2_en": "He cleared the fence in one leaping bound and landed safely on the other side.",
+    "s2_pl": "Przekroczył płot jednym skaczącym susem i wylądował bezpiecznie po drugiej stronie.",
+    "id": 92
   },
   {
-    "id": 93,
     "en": "sprang",
-    "pl": "wyskoczył"
+    "pl": "wyskoczył",
+    "s1_en": "The cat sprang from the sofa and knocked the flower vase off the window ledge.",
+    "s1_pl": "Kot wyskoczył z sofy i strącił wazon z kwiatami z parapetu okna.",
+    "s2_en": "She sprang to her feet and began clapping as soon as she heard the final score.",
+    "s2_pl": "Wyskoczyla na nogi i zaczęła klaskać, gdy tylko usłyszała końcowy wynik.",
+    "id": 93
   },
   {
-    "id": 94,
     "en": "in a matter of",
-    "pl": "w kwestii"
+    "pl": "w kwestii",
+    "s1_en": "The emergency team resolved the crisis in a matter of hours with impressive efficiency.",
+    "s1_pl": "Zespół ratunkowy rozwiązał kryzys w kwestii godzin z imponującą efektywnością.",
+    "s2_en": "Technology has changed communication completely in a matter of just a few decades.",
+    "s2_pl": "Technologia całkowicie zmieniła komunikację w kwestii zaledwie kilku dziesięcioleci.",
+    "id": 94
   },
   {
-    "id": 95,
     "en": "favor of a referendum",
-    "pl": "za referendum"
+    "pl": "za referendum",
+    "s1_en": "A majority of citizens voted in favor of a referendum on the country's independence.",
+    "s1_pl": "Większość obywateli głosowała za referendum w sprawie niepodległości kraju.",
+    "s2_en": "Several prominent politicians declared their support in favor of a referendum on the issue.",
+    "s2_pl": "Kilku wybitnych polityków zadeklarowało swoje poparcie za referendum w tej sprawie.",
+    "id": 95
   },
   {
-    "id": 96,
     "en": "mightly",
-    "pl": "potężnie"
+    "pl": "potężnie",
+    "s1_en": "The river flowed mightly after weeks of heavy rain, flooding the surrounding farmland.",
+    "s1_pl": "Rzeka płynęła potężnie po tygodniach intensywnych opadów, zalewając okoliczne pola uprawne.",
+    "s2_en": "He swung the hammer mightly and drove the nail deep into the thick wooden beam.",
+    "s2_pl": "Uderzył młotem potężnie i wbił gwóźdź głęboko w gruby drewniany belkę.",
+    "id": 96
   },
   {
-    "id": 97,
     "en": "blasts off",
-    "pl": "wystrzeliwuje"
+    "pl": "wystrzeliwuje",
+    "s1_en": "The rocket blasts off from the launch pad surrounded by enormous clouds of smoke and fire.",
+    "s1_pl": "Rakieta wystrzeliwuje z wyrzutni otoczona ogromnymi chmurami dymu i ognia.",
+    "s2_en": "Her new career blasts off after the viral social media video brought worldwide attention.",
+    "s2_pl": "Jej nowa kariera wystrzeliwuje po tym, jak wirusowy film w mediach społecznościowych przyniósł światową uwagę.",
+    "id": 97
   },
   {
-    "id": 98,
     "en": "smote",
-    "pl": "uderzyć"
+    "pl": "uderzyć",
+    "s1_en": "In the ancient legend, the hero smote the dragon with a single mighty blow of his sword.",
+    "s1_pl": "W starożytnej legendzie bohater zdołał uderzyć smoka jednym potężnym ciosem swojego miecza.",
+    "s2_en": "Lightning smote the old oak tree and split it completely in half overnight.",
+    "s2_pl": "Piorun zdołał uderzyć w stary dąb i całkowicie go rozłupał na pół w nocy.",
+    "id": 98
   },
   {
-    "id": 99,
     "en": "deep-throat",
-    "pl": "głębokie gardło"
+    "pl": "głębokie gardło",
+    "s1_en": "The investigative journalist relied on a deep-throat source inside the government to expose the scandal.",
+    "s1_pl": "Dziennikarz śledczy polegał na źródle z głębokiego gardła wewnątrz rządu, aby ujawnić skandal.",
+    "s2_en": "Acting as a deep-throat for the press, he risked his career to reveal the truth.",
+    "s2_pl": "Działając jako głębokie gardło dla prasy, ryzykował swoją karierę, aby ujawnić prawdę.",
+    "id": 99
   },
   {
-    "id": 100,
     "en": "distinguish",
-    "pl": "wyróżnić"
+    "pl": "wyróżnić",
+    "s1_en": "It can be difficult to distinguish between the two twins because they look absolutely identical.",
+    "s1_pl": "Trudno wyróżnić dwójkę bliźniaków, bo wyglądają absolutnie identycznie.",
+    "s2_en": "Her ability to distinguish subtle colour differences made her an exceptional textile designer.",
+    "s2_pl": "Jej zdolność do wyróżniania subtelnych różnic kolorystycznych uczyniła ją wyjątkową projektantką tekstyliów.",
+    "id": 100
   },
   {
-    "id": 101,
     "en": "harsh",
-    "pl": "szorstki"
+    "pl": "szorstki",
+    "s1_en": "The harsh Arctic winds made it nearly impossible to work outside for more than a few minutes.",
+    "s1_pl": "Szorstkie arktyczne wiatry sprawiały, że praca na zewnątrz przez więcej niż kilka minut była prawie niemożliwa.",
+    "s2_en": "The teacher's harsh criticism of the student's essay left him feeling discouraged and defeated.",
+    "s2_pl": "Szorstka krytyka nauczyciela dotycząca eseju ucznia sprawiła, że poczuł się zniechęcony i pokonany.",
+    "id": 101
   },
   {
-    "id": 102,
     "en": "among",
-    "pl": "wśród"
+    "pl": "wśród",
+    "s1_en": "Among the many applicants, only three candidates were selected for the final interview stage.",
+    "s1_pl": "Wśród wielu kandydatów tylko trzech zostało wybranych do ostatniego etapu rozmów kwalifikacyjnych.",
+    "s2_en": "She was happy to find herself among friends who truly understood and supported her ambitions.",
+    "s2_pl": "Była szczęśliwa, że znalazła się wśród przyjaciół, którzy naprawdę rozumieli i wspierali jej ambicje.",
+    "id": 102
   },
   {
-    "id": 103,
     "en": "stiffened",
-    "pl": "usztywniony"
+    "pl": "usztywniony",
+    "s1_en": "He stiffened when he heard the unexpected knock at the door late at night.",
+    "s1_pl": "Usztywnił się, gdy usłyszał nieoczekiwane pukanie do drzwi późno w nocy.",
+    "s2_en": "The old leather jacket had stiffened after years of neglect and needed conditioning treatment.",
+    "s2_pl": "Stara skórzana kurtka została usztywniona po latach zaniedbania i wymagała zabiegu pielęgnacyjnego.",
+    "id": 103
   },
   {
-    "id": 104,
     "en": "gazed",
-    "pl": "wpatrywał się"
+    "pl": "wpatrywał się",
+    "s1_en": "She gazed out of the train window at the passing countryside in silent contemplation.",
+    "s1_pl": "Wpatrywała się przez okno pociągu w mijający krajobraz w milczącym zamyśleniu.",
+    "s2_en": "The astronomer gazed through the telescope for hours, searching for a new planet.",
+    "s2_pl": "Astronom wpatrywał się przez teleskop przez godziny, szukając nowej planety.",
+    "id": 104
   },
   {
-    "id": 105,
     "en": "dim",
-    "pl": "ciemny"
+    "pl": "ciemny",
+    "s1_en": "The only light in the dim corridor came from a single flickering candle on the wall.",
+    "s1_pl": "Jedyne światło w ciemnym korytarzu pochodziło z jednej migoczącej świecy na ścianie.",
+    "s2_en": "She had only a dim memory of the accident and could not recall any specific details.",
+    "s2_pl": "Miała tylko ciemne wspomnienie wypadku i nie mogła sobie przypomnieć żadnych konkretnych szczegółów.",
+    "id": 105
   },
   {
-    "id": 106,
     "en": "remote",
-    "pl": "odległy"
+    "pl": "odległy",
+    "s1_en": "They dreamed of retiring to a remote island far from the noise and rush of city life.",
+    "s1_pl": "Marzyli o emeryturze na odległej wyspie, z dala od hałasu i pośpiechu życia miejskiego.",
+    "s2_en": "The remote control for the television stopped working after the batteries ran out.",
+    "s2_pl": "Odległy pilot do telewizora przestał działać po wyczerpaniu baterii.",
+    "id": 106
   },
   {
-    "id": 107,
     "en": "seemed",
-    "pl": "wydawało się"
+    "pl": "wydawało się",
+    "s1_en": "Everything seemed perfectly normal until she noticed that the back door had been forced open.",
+    "s1_pl": "Wszystko wydawało się zupełnie normalne, dopóki nie zauważyła, że tylne drzwi zostały wyważone.",
+    "s2_en": "The project seemed straightforward at first but turned out to be far more complex than expected.",
+    "s2_pl": "Projekt wydawał się na początku prosty, ale okazał się znacznie bardziej skomplikowany niż oczekiwano.",
+    "id": 107
   },
   {
-    "id": 108,
     "en": "summit",
-    "pl": "szczyt"
+    "pl": "szczyt",
+    "s1_en": "Reaching the summit of Everest had been her lifelong dream and the greatest challenge she faced.",
+    "s1_pl": "Dotarcie na szczyt Everestu było jej marzeniem życia i największym wyzwaniem, z jakim się zmierzyła.",
+    "s2_en": "World leaders gathered for a historic summit to discuss solutions to the global climate crisis.",
+    "s2_pl": "Światowi liderzy zebrali się na historycznym szczycie, aby omówić rozwiązania globalnego kryzysu klimatycznego.",
+    "id": 108
   },
   {
-    "id": 109,
     "en": "perplexities",
-    "pl": "zakłopotania"
+    "pl": "zakłopotania",
+    "s1_en": "The perplexities of modern tax law left even experienced accountants confused and uncertain.",
+    "s1_pl": "Zakłopotania związane z nowoczesnym prawem podatkowym wprawiły nawet doświadczonych księgowych w zakłopotanie i niepewność.",
+    "s2_en": "She wrote about the perplexities of raising teenagers in a rapidly changing digital world.",
+    "s2_pl": "Pisała o zakłopotaniach związanych z wychowywaniem nastolatków w szybko zmieniającym się cyfrowym świecie.",
+    "id": 109
   },
   {
-    "id": 110,
     "en": "hesitate",
-    "pl": "wahać się"
+    "pl": "wahać się",
+    "s1_en": "Do not hesitate to call me if you need any help or have questions at any time.",
+    "s1_pl": "Nie wahaj się zadzwonić do mnie, jeśli potrzebujesz pomocy lub masz pytania o dowolnej porze.",
+    "s2_en": "She did not hesitate for a single moment before jumping into the river to save the drowning child.",
+    "s2_pl": "Nie zawahała się ani przez chwilę przed skokiem do rzeki, aby uratować tonące dziecko.",
+    "id": 110
   },
   {
-    "id": 111,
     "en": "seeking",
-    "pl": "poszukiwanie"
+    "pl": "poszukiwanie",
+    "s1_en": "The young graduate was actively seeking employment in the field of environmental engineering.",
+    "s1_pl": "Młody absolwent aktywnie zajmował się poszukiwaniem zatrudnienia w dziedzinie inżynierii środowiska.",
+    "s2_en": "The organisation has been seeking volunteers for its community garden project all summer.",
+    "s2_pl": "Organizacja przez całe lato zajmowała się poszukiwaniem wolontariuszy do projektu ogrodu społecznościowego.",
+    "id": 111
   },
   {
-    "id": 112,
     "en": "bent to",
-    "pl": "zgięty do"
+    "pl": "zgięty do",
+    "s1_en": "He bent to pick up the heavy package from the floor and felt a sharp pain in his back.",
+    "s1_pl": "Zgiął się, aby podnieść ciężką paczkę z podłogi i poczuł ostry ból w plecach.",
+    "s2_en": "The tall sunflower bent to the ground under the weight of its enormous heavy head.",
+    "s2_pl": "Wysoki słonecznik był zgięty do ziemi pod ciężarem swojej ogromnej ciężkiej głowy.",
+    "id": 112
   },
   {
-    "id": 113,
     "en": "sped on",
-    "pl": "przyspieszył"
+    "pl": "przyspieszył",
+    "s1_en": "The ambulance sped on through the red lights with its siren blaring loudly.",
+    "s1_pl": "Karetka przyspieszyła na czerwonych światłach z głośno wyjącą syreną.",
+    "s2_en": "Time sped on during the holiday and suddenly it was the last day before returning home.",
+    "s2_pl": "Czas przyspieszył podczas wakacji i nagle był to ostatni dzień przed powrotem do domu.",
+    "id": 113
   },
   {
-    "id": 114,
     "en": "convey",
-    "pl": "przekazywać"
+    "pl": "przekazywać",
+    "s1_en": "Words alone cannot convey how deeply grateful I am for all your help and support.",
+    "s1_pl": "Same słowa nie mogą przekazywać, jak głęboko jestem wdzięczny za całą waszą pomoc i wsparcie.",
+    "s2_en": "The documentary uses powerful imagery to convey the devastating impact of deforestation.",
+    "s2_pl": "Dokumentalny używa potężnych obrazów, aby przekazywać niszczycielski wpływ wylesienia.",
+    "id": 114
   },
   {
-    "id": 115,
     "en": "common",
-    "pl": "wspólny"
+    "pl": "wspólny",
+    "s1_en": "A love of travel and good food was the common ground that brought them together as friends.",
+    "s1_pl": "Miłość do podróży i dobrego jedzenia była wspólnym mianownikiem, który zbliżył ich jako przyjaciół.",
+    "s2_en": "It is common knowledge that regular exercise and a balanced diet improve overall health significantly.",
+    "s2_pl": "To powszechna wiedza, że regularne ćwiczenia i zbilansowana dieta znacznie poprawiają ogólny stan zdrowia.",
+    "id": 115
   },
   {
-    "id": 116,
     "en": "urge",
-    "pl": "pragnienie"
+    "pl": "pragnienie",
+    "s1_en": "She felt a sudden urge to drop everything and travel somewhere completely new and unfamiliar.",
+    "s1_pl": "Poczuła nagłe pragnienie, aby rzucić wszystko i pojechać gdzieś zupełnie nowego i nieznanego.",
+    "s2_en": "The doctor urged the patient to make significant changes to his diet and lifestyle immediately.",
+    "s2_pl": "Lekarz nalegał, aby pacjent natychmiast dokonał znaczących zmian w swojej diecie i stylu życia.",
+    "id": 116
   },
   {
-    "id": 117,
     "en": "indeed",
-    "pl": "Rzeczywiście"
+    "pl": "Rzeczywiście",
+    "s1_en": "The rumours about his promotion turned out to be true indeed, and he was now the director.",
+    "s1_pl": "Plotki o jego awansie okazały się rzeczywiście prawdziwe i był teraz dyrektorem.",
+    "s2_en": "It is indeed a challenge to balance a demanding career with a fulfilling personal life.",
+    "s2_pl": "Rzeczywiście trudno jest pogodzić wymagającą karierę z satysfakcjonującym życiem osobistym.",
+    "id": 117
   },
   {
-    "id": 118,
     "en": "intended",
-    "pl": "przeznaczony"
+    "pl": "przeznaczony",
+    "s1_en": "The medicine is intended for adults only and should be kept out of the reach of children.",
+    "s1_pl": "Lek jest przeznaczony wyłącznie dla dorosłych i należy go trzymać z dala od zasięgu dzieci.",
+    "s2_en": "His joke was intended to lighten the mood, but it was unfortunately taken the wrong way.",
+    "s2_pl": "Jego żart był przeznaczony do rozładowania atmosfery, ale niestety został źle odebrany.",
+    "id": 118
   },
   {
-    "id": 119,
     "en": "trzymaj mocno",
-    "pl": "hold it tight"
+    "pl": "hold it tight",
+    "s1_en": "Trzymaj mocno the rope while I climb down so that we can all reach the bottom safely.",
+    "s1_pl": "Trzymaj mocno linę, kiedy będę się wspinać w dół, żebyśmy wszyscy mogli bezpiecznie dotrzeć na dół.",
+    "s2_en": "She told her daughter to trzymaj mocno her hand when crossing the busy street.",
+    "s2_pl": "Powiedziała córce, żeby trzymaj mocno jej rękę podczas przekraczania ruchliwej ulicy.",
+    "id": 119
   },
   {
-    "id": 120,
     "en": "scuba diving",
-    "pl": "nurkowanie"
+    "pl": "nurkowanie",
+    "s1_en": "She tried scuba diving for the first time during the holiday and was amazed by the underwater world.",
+    "s1_pl": "Próbowała nurkowania po raz pierwszy podczas wakacji i była zdumiona podwodnym światem.",
+    "s2_en": "Scuba diving in the coral reefs of Thailand offers some of the most spectacular views on earth.",
+    "s2_pl": "Nurkowanie w koralowych rafach Tajlandii oferuje jedne z najbardziej spektakularnych widoków na ziemi.",
+    "id": 120
   },
   {
-    "id": 121,
     "en": "what brought",
-    "pl": "co przyniosło"
+    "pl": "co przyniosło",
+    "s1_en": "Nobody knew what brought the mysterious traveller to their small remote village in the mountains.",
+    "s1_pl": "Nikt nie wiedział, co przyniosło tajemniczego podróżnika do ich małej, odległej górskiej wioski.",
+    "s2_en": "She reflected on what brought her to this point in her life and felt genuine pride.",
+    "s2_pl": "Zastanawiała się nad tym, co przyniosło ją do tego punktu w jej życiu i poczuła prawdziwą dumę.",
+    "id": 121
   },
   {
-    "id": 122,
     "en": "sustainable",
-    "pl": "zrównoważony"
+    "pl": "zrównoważony",
+    "s1_en": "The company committed to using only sustainable materials in all its products by 2030.",
+    "s1_pl": "Firma zobowiązała się do używania wyłącznie zrównoważonych materiałów we wszystkich swoich produktach do 2030 roku.",
+    "s2_en": "Building a sustainable economy requires investing in renewable energy and green infrastructure.",
+    "s2_pl": "Budowanie zrównoważonej gospodarki wymaga inwestowania w energię odnawialną i zieloną infrastrukturę.",
+    "id": 122
   },
   {
-    "id": 123,
     "en": "islet",
-    "pl": "wysepka"
+    "pl": "wysepka",
+    "s1_en": "The tiny islet in the middle of the lake was home to thousands of nesting seabirds.",
+    "s1_pl": "Mała wysepka pośrodku jeziora była domem dla tysięcy gniazdujących ptaków morskich.",
+    "s2_en": "They rowed out to the peaceful islet and spent the afternoon exploring its rocky shores.",
+    "s2_pl": "Wiosłowali na spokojną wysepkę i spędzili popołudnie na zwiedzaniu jej skalistych brzegów.",
+    "id": 123
   },
   {
-    "id": 124,
     "en": "picturesque",
-    "pl": "malowniczy"
+    "pl": "malowniczy",
+    "s1_en": "The picturesque village with its cobblestone streets attracted thousands of tourists each summer.",
+    "s1_pl": "Malownicza wioska z jej brukowanymi uliczkami przyciągała tysiące turystów każdego lata.",
+    "s2_en": "From the hilltop, they had a picturesque view of the river winding through the valley below.",
+    "s2_pl": "Ze szczytu wzgórza mieli malowniczy widok na rzekę wijącą się przez dolinę poniżej.",
+    "id": 124
   },
   {
-    "id": 125,
     "en": "strolling",
-    "pl": "spacerowy"
+    "pl": "spacerowy",
+    "s1_en": "They spent Sunday afternoon strolling along the riverside and enjoying the warm autumn sunshine.",
+    "s1_pl": "Spędzili niedzielne popołudnie spacerując wzdłuż rzeki i ciesząc się ciepłym jesiennym słońcem.",
+    "s2_en": "Strolling through the old market, she discovered a small antique shop full of fascinating objects.",
+    "s2_pl": "Spacerując po starym targu, odkryła mały sklep z antykami pełen fascynujących przedmiotów.",
+    "id": 125
   },
   {
-    "id": 126,
     "en": "important issue",
-    "pl": "ważna kwestia"
+    "pl": "ważna kwestia",
+    "s1_en": "Mental health remains an important issue that society must address with greater urgency and resources.",
+    "s1_pl": "Zdrowie psychiczne pozostaje ważną kwestią, którą społeczeństwo musi zająć się z większą pilnością i zasobami.",
+    "s2_en": "The committee spent the entire meeting discussing the important issue of affordable housing.",
+    "s2_pl": "Komitet spędził całe spotkanie omawiając ważną kwestię przystępnego cenowo mieszkalnictwa.",
+    "id": 126
   },
   {
-    "id": 127,
     "en": "issue",
-    "pl": "wydanie"
+    "pl": "wydanie",
+    "s1_en": "The charity published a special issue of its magazine dedicated entirely to climate change.",
+    "s1_pl": "Organizacja charytatywna opublikowała specjalne wydanie swojego magazynu poświęcone w całości zmianom klimatycznym.",
+    "s2_en": "Nobody could deny that the lack of funding was the central issue facing the hospital.",
+    "s2_pl": "Nikt nie mógł zaprzeczyć, że brak finansowania był główną kwestią, z którą borykał się szpital.",
+    "id": 127
   },
   {
-    "id": 128,
     "en": "awareness",
-    "pl": "świadomość"
+    "pl": "świadomość",
+    "s1_en": "The campaign successfully raised public awareness about the dangers of texting while driving.",
+    "s1_pl": "Kampania skutecznie podniosła publiczną świadomość na temat niebezpieczeństw pisania SMS-ów podczas prowadzenia samochodu.",
+    "s2_en": "Self-awareness is a crucial skill for leaders who want to inspire and motivate their teams.",
+    "s2_pl": "Samoświadomość jest kluczową umiejętnością dla liderów, którzy chcą inspirować i motywować swoje zespoły.",
+    "id": 128
   },
   {
-    "id": 129,
     "en": "approach",
-    "pl": "zbliżać się"
+    "pl": "zbliżać się",
+    "s1_en": "As winter began to approach, the farmers hurried to harvest the last of their crops.",
+    "s1_pl": "Gdy zima zaczęła się zbliżać, rolnicy spieszyli się ze zbiorem ostatnich plonów.",
+    "s2_en": "Her calm and methodical approach to problem-solving impressed everyone in the management team.",
+    "s2_pl": "Jej spokojne i metodyczne podejście do rozwiązywania problemów wywarło wrażenie na całym zespole zarządzającym.",
+    "id": 129
   },
   {
-    "id": 130,
     "en": "engage",
-    "pl": "angażować się"
+    "pl": "angażować się",
+    "s1_en": "Teachers must find creative ways to engage students who struggle to focus during long lessons.",
+    "s1_pl": "Nauczyciele muszą znajdować kreatywne sposoby, aby angażować uczniów, którym trudno skupić się podczas długich lekcji.",
+    "s2_en": "The politician refused to engage with reporters who asked questions about the financial scandal.",
+    "s2_pl": "Polityk odmówił angażowania się z dziennikarzami, którzy zadawali pytania o finansowy skandal.",
+    "id": 130
   },
   {
-    "id": 131,
     "en": "empowering",
-    "pl": "dający siłę"
+    "pl": "dający siłę",
+    "s1_en": "The workshop was a truly empowering experience that gave participants the confidence to pursue their goals.",
+    "s1_pl": "Warsztaty były naprawdę dającym siłę doświadczeniem, które dało uczestnikom pewność siebie do realizacji celów.",
+    "s2_en": "She found the book deeply empowering and shared it with every woman she knew.",
+    "s2_pl": "Znalazła książkę głęboko dającą siłę i podzieliła się nią z każdą kobietą, którą znała.",
+    "id": 131
   },
   {
-    "id": 132,
     "en": "extraordinary",
-    "pl": "nadzwyczajny"
+    "pl": "nadzwyczajny",
+    "s1_en": "The scientist made an extraordinary discovery that completely changed our understanding of the universe.",
+    "s1_pl": "Naukowiec dokonał nadzwyczajnego odkrycia, które całkowicie zmieniło nasze rozumienie wszechświata.",
+    "s2_en": "She showed extraordinary courage in standing up against injustice when everyone else remained silent.",
+    "s2_pl": "Wykazała nadzwyczajną odwagę, stając w obronie sprawiedliwości, gdy wszyscy pozostali milczeli.",
+    "id": 132
   },
   {
-    "id": 133,
     "en": "Mediterranean",
-    "pl": "śródziemnomorski"
+    "pl": "śródziemnomorski",
+    "s1_en": "The Mediterranean diet rich in olive oil, fish, and vegetables is linked to longer life expectancy.",
+    "s1_pl": "Dieta śródziemnomorska bogata w oliwę z oliwek, ryby i warzywa wiąże się z dłuższą oczekiwaną długością życia.",
+    "s2_en": "They sailed across the Mediterranean Sea from Spain to Greece over a period of three weeks.",
+    "s2_pl": "Przez trzy tygodnie żeglowali przez Morze Śródziemnomorskie z Hiszpanii do Grecji.",
+    "id": 133
   }
 ]

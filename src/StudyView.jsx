@@ -1,24 +1,23 @@
 import { QUALITY } from './sm2.js'
+import SentenceBlock from './SentenceBlock.jsx'
 
 export default function StudyView({ session, onFlip, onAnswer, onEnd }) {
   if (!session) return null
 
-  // Sesja zakończona
   if (session.done) {
-    const total  = session.queue.length
-    const again  = session.queue.filter((_, i) => i < session.index).length  // uproszczenie
     return (
       <div className="done-screen">
         <div className="done-emoji">🎉</div>
         <div className="done-title">Sesja ukończona!</div>
         <p className="done-sub">
-          Powtórzyłeś {total} kart.{'\n'}
+          Powtórzyłeś {session.queue.length} kart.{'\n'}
           Wróć jutro po nowe powtórki.
         </p>
-
         <div className="done-stats">
           <div className="done-stat">
-            <div className="done-stat-val" style={{ color: 'var(--neon-green)' }}>{total}</div>
+            <div className="done-stat-val" style={{ color: 'var(--neon-green)' }}>
+              {session.queue.length}
+            </div>
             <div className="done-stat-label">Kart</div>
           </div>
           <div className="done-stat">
@@ -30,7 +29,6 @@ export default function StudyView({ session, onFlip, onAnswer, onEnd }) {
             <div className="done-stat-label">Postęp</div>
           </div>
         </div>
-
         <button className="start-btn" onClick={onEnd} style={{ marginTop: 8 }}>
           Wróć do domu
         </button>
@@ -39,12 +37,11 @@ export default function StudyView({ session, onFlip, onAnswer, onEnd }) {
   }
 
   const card     = session.queue[session.index]
+  const word     = card.word
   const total    = session.queue.length
-  const current  = session.index + 1
   const progress = (session.index / total) * 100
   const flipped  = session.flipped
 
-  // Wskaźnik trudności karty
   const easeLabel = (ef) => {
     if (ef >= 2.8) return ''
     if (ef >= 2.2) return '·'
@@ -54,66 +51,63 @@ export default function StudyView({ session, onFlip, onAnswer, onEnd }) {
 
   return (
     <div className="study">
-      {/* Pasek postępu sesji */}
       <div className="session-progress">
         <div className="session-progress-fill" style={{ width: `${progress}%` }} />
       </div>
-      <div className="session-counter">{current} / {total}</div>
+      <div className="session-counter">{session.index + 1} / {total}</div>
 
-      {/* Karta */}
-      <div className="card-container" onClick={!flipped ? onFlip : undefined}>
-        <div className={`card ${flipped ? 'flipped' : ''}`}>
+      <div
+        className="card-container"
+        onClick={!flipped ? onFlip : undefined}
+        style={{ minHeight: flipped ? 'auto' : undefined }}
+      >
+        <div className={`card ${flipped ? 'flipped' : ''}`}
+          style={{ position: flipped ? 'relative' : undefined }}>
+
           {/* Przód — angielski */}
-          <div className="card-face front">
+          <div className="card-face front"
+            style={{ position: flipped ? 'absolute' : 'relative' }}>
             {easeLabel(card.easeFactor) && (
-              <span className="card-ease" title="Trudność">
-                {easeLabel(card.easeFactor)}
-              </span>
+              <span className="card-ease">{easeLabel(card.easeFactor)}</span>
             )}
             <span className="card-lang">🇬🇧 angielski</span>
-            <span className="card-word">{card.word.en}</span>
-            <span className="card-hint">
-              <span>👆</span> dotknij aby odkryć
-            </span>
+            <span className="card-word">{word.en}</span>
+            <span className="card-hint"><span>👆</span> dotknij aby odkryć</span>
           </div>
 
-          {/* Tył — polski */}
-          <div className="card-face back">
+          {/* Tył — polski + zdania */}
+          <div className="card-face back"
+            style={{
+              position: flipped ? 'relative' : 'absolute',
+              transform: flipped ? 'none' : 'rotateY(180deg)',
+              overflowY: 'auto',
+              maxHeight: '65vh',
+              padding: '20px 18px',
+              alignItems: 'flex-start',
+              justifyContent: 'flex-start',
+              gap: 8,
+            }}>
             <span className="card-lang">🇵🇱 polski</span>
-            <span className="card-word">{card.word.pl}</span>
-            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-              {card.word.en}
-            </span>
+            <span className="card-word" style={{ marginBottom: 4 }}>{word.pl}</span>
+            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>{word.en}</span>
+            <SentenceBlock word={word} />
           </div>
         </div>
       </div>
 
-      {/* Wskazówka / przyciski */}
       <div className="tap-hint">
         {!flipped ? 'Dotknij kartę aby zobaczyć odpowiedź' : 'Jak Ci poszło?'}
       </div>
 
       <div className={`answer-buttons ${flipped ? 'visible' : ''}`}>
-        <button
-          className="ans-btn ans-again"
-          onClick={() => onAnswer(QUALITY.AGAIN)}
-        >
-          ✕
-          <span className="ans-btn-label">Nie pamiętam</span>
+        <button className="ans-btn ans-again" onClick={() => onAnswer(QUALITY.AGAIN)}>
+          ✕<span className="ans-btn-label">Nie pamiętam</span>
         </button>
-        <button
-          className="ans-btn ans-hard"
-          onClick={() => onAnswer(QUALITY.HARD)}
-        >
-          △
-          <span className="ans-btn-label">Trudne</span>
+        <button className="ans-btn ans-hard" onClick={() => onAnswer(QUALITY.HARD)}>
+          △<span className="ans-btn-label">Trudne</span>
         </button>
-        <button
-          className="ans-btn ans-easy"
-          onClick={() => onAnswer(QUALITY.EASY)}
-        >
-          ✓
-          <span className="ans-btn-label">Łatwe</span>
+        <button className="ans-btn ans-easy" onClick={() => onAnswer(QUALITY.EASY)}>
+          ✓<span className="ans-btn-label">Łatwe</span>
         </button>
       </div>
     </div>
