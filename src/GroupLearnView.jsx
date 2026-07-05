@@ -1,4 +1,4 @@
-import SentenceBlock from './SentenceBlock.jsx'
+import FlashCard from './FlashCard.jsx'
 
 export default function GroupLearnView({ session, onFlip, onNext, onExit }) {
   if (!session) return null
@@ -33,48 +33,21 @@ export default function GroupLearnView({ session, onFlip, onNext, onExit }) {
       </div>
       <div className="session-counter">{index + 1} / {total}</div>
 
-      <div
-        className="card-container"
-        onClick={!flipped ? onFlip : undefined}
-      >
-        <div className={`card ${flipped ? 'flipped' : ''}`}
-          style={{ position: flipped ? 'relative' : undefined }}>
-
-          <div className="card-face front"
-            style={{ position: flipped ? 'absolute' : 'relative' }}>
-            <span className="card-lang">🇬🇧 angielski</span>
-            <span className="card-word">{word.en}</span>
-            <span className="card-hint"><span>👆</span> dotknij aby odkryć</span>
-          </div>
-
-          <div className="card-face back"
-            style={{
-              position: flipped ? 'relative' : 'absolute',
-              transform: flipped ? 'none' : 'rotateY(180deg)',
-              overflowY: 'auto',
-              maxHeight: '60vh',
-              padding: '20px 18px',
-              alignItems: 'flex-start',
-              justifyContent: 'flex-start',
-              gap: 8,
-            }}>
-            <span className="card-lang">🇵🇱 polski</span>
-            <span className="card-word" style={{ marginBottom: 4 }}>{word.pl}</span>
-            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>{word.en}</span>
-            <SentenceBlock word={word} />
-          </div>
-        </div>
-      </div>
+      <FlashCard
+        word={word}
+        flipped={flipped}
+        onFlip={onFlip}
+      />
 
       <div className="tap-hint">
         {!flipped ? 'Dotknij kartę aby zobaczyć tłumaczenie' : ''}
       </div>
 
-      <div style={{ display: flipped ? 'block' : 'none' }}>
+      {flipped && (
         <button className="start-btn" onClick={onNext}>
           {index + 1 < total ? 'Dalej →' : 'Zakończ naukę'}
         </button>
-      </div>
+      )}
     </div>
   )
 }

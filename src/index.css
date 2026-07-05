@@ -315,32 +315,15 @@ button {
   margin-bottom: 20px;
 }
 
-/* Flip card */
+/* ── Karta — nowy mechanizm (bez CSS 3D flip, toggle widoczności) ── */
+
 .card-container {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  perspective: 1000px;
-  margin-bottom: 24px;
-}
-
-.card {
   width: 100%;
-  max-height: 340px;
-  position: relative;
-  transform-style: preserve-3d;
-  transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
-  cursor: pointer;
+  margin-bottom: 16px;
 }
 
-
-
-.card-face {
-  position: absolute;
-  inset: 0;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
+/* PRZÓD */
+.card-front {
   background: var(--bg-surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
@@ -348,18 +331,39 @@ button {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 32px 24px;
-  gap: 16px;
-  min-height: 260px;
+  padding: 36px 24px;
+  gap: 14px;
+  min-height: 220px;
+  cursor: pointer;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  text-align: center;
 }
 
-.card-face.back {
-  transform: rotateY(180deg);
-  background: var(--bg-elevated);
+.card-front:active {
   border-color: var(--neon-primary);
-  box-shadow: 0 0 30px rgba(167,139,250,0.12);
+  box-shadow: 0 0 20px rgba(167,139,250,0.15);
 }
 
+/* TYŁ */
+.card-back {
+  background: var(--bg-elevated);
+  border: 1px solid var(--neon-primary);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 20px 16px;
+  gap: 10px;
+  box-shadow: 0 0 24px rgba(167,139,250,0.1);
+  animation: slideIn 0.22s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Wspólne elementy */
 .card-lang {
   font-size: 0.68rem;
   text-transform: uppercase;
@@ -367,15 +371,20 @@ button {
   color: var(--text-muted);
 }
 
-.card-word {
-  font-size: clamp(1.6rem, 6vw, 2.2rem);
+/* Słowo na przodzie */
+.card-word-front {
+  font-size: clamp(1.7rem, 7vw, 2.4rem);
   font-weight: 700;
   text-align: center;
   line-height: 1.2;
   color: var(--text-primary);
 }
 
-.card-face.back .card-word {
+/* Słowo na tyle — mniejsze żeby zmieścić zdania */
+.card-word-back {
+  font-size: clamp(1.3rem, 5vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.2;
   color: var(--neon-primary);
 }
 
@@ -388,11 +397,99 @@ button {
 }
 
 .card-ease {
-  position: absolute;
-  top: 14px;
-  right: 16px;
   font-size: 0.65rem;
   color: var(--text-muted);
+  align-self: flex-end;
+}
+
+/* Rząd: słowo + link odsłuchu */
+.card-word-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Kontrolki rozmiaru czcionki */
+.font-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-end;
+  margin-bottom: -4px;
+}
+
+.font-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+
+.font-btn:active { background: var(--bg-elevated); color: var(--neon-primary); }
+
+/* Przycisk odsłuchu (Web Speech API) */
+.speak-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(96,165,250,0.08);
+  border: 1px solid rgba(96,165,250,0.22);
+  color: var(--neon-blue);
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.speak-btn:hover, .speak-btn:active {
+  background: rgba(96,165,250,0.2);
+  border-color: var(--neon-blue);
+}
+
+.speak-btn.playing {
+  background: rgba(248,113,113,0.12);
+  border-color: rgba(248,113,113,0.4);
+  color: var(--neon-red);
+  animation: pulse-ring 1s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0 0 rgba(248,113,113,0.4); }
+  70%  { box-shadow: 0 0 0 6px rgba(248,113,113,0); }
+  100% { box-shadow: 0 0 0 0 rgba(248,113,113,0); }
+}
+
+/* Tekst zdania klikalny — subtelny podkreślnik przy hover */
+.clickable-sentence {
+  cursor: pointer;
+  border-bottom: 1px dashed rgba(167,139,250,0.25);
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.clickable-sentence:hover {
+  border-bottom-color: var(--neon-primary);
+  color: #e8e7f5;
+}
+
+/* Angielski oryginał pod tłumaczeniem */
+.card-original {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-style: italic;
 }
 
 /* Answer buttons */
@@ -947,8 +1044,7 @@ button {
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-top: 8px;
+  gap: 12px;
   padding-top: 12px;
   border-top: 1px solid rgba(167,139,250,0.2);
 }
@@ -956,19 +1052,33 @@ button {
 .card-sentence {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
 }
 
+.sentence-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sentence-num {
+  font-size: 0.62rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Rozmiar regulowany przez JS (--sz) */
 .sentence-en {
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  line-height: 1.4;
+  font-size: var(--sentence-size, 0.82rem);
+  color: #d4d3e0;
+  line-height: 1.55;
 }
 
 .sentence-pl {
-  font-size: 0.74rem;
-  color: var(--text-muted);
-  line-height: 1.4;
+  font-size: calc(var(--sentence-size, 0.82rem) * 0.92);
+  color: #a8a7b8;
+  line-height: 1.5;
   font-style: italic;
 }
 
@@ -979,10 +1089,49 @@ button {
   font-style: normal;
 }
 
-.sentence-num {
+/* ── Przełącznik trybu TTS ───────────────────────────────────────────── */
+
+.mode-toggle {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+
+.mode-toggle:hover, .mode-toggle:active {
+  background: var(--bg-elevated);
+  border-color: var(--neon-primary);
+}
+
+/* Google Translate button wariant */
+.speak-btn.gt-btn {
+  text-decoration: none;
+  background: rgba(52,211,153,0.08);
+  border-color: rgba(52,211,153,0.25);
+  color: var(--neon-green);
+}
+
+.speak-btn.gt-btn:hover {
+  background: rgba(52,211,153,0.18);
+  border-color: var(--neon-green);
+}
+
+/* Etykieta aktywnego trybu */
+.tts-mode-label {
   font-size: 0.62rem;
   color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 1px;
+  text-align: right;
+  width: 100%;
+  padding-top: 4px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  margin-top: 4px;
 }
