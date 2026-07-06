@@ -1641,3 +1641,129 @@ button {
 
 /* ── Przycisk pokaż hasło ───────────────────── */
 .pass-wrap { position: relative; }
+
+/* ═══════════════════════════════════════════
+   EDYTOR GRUP — word picker + rozwinięte
+═══════════════════════════════════════════ */
+
+/* Modal wysoki (word picker) */
+.modal-tall {
+  max-height: 96vh;
+}
+
+/* Przyciski zaznacz wszystkie / wyczyść */
+.word-pick-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid rgba(96,165,250,0.3);
+  background: rgba(96,165,250,0.07);
+  color: var(--neon-blue);
+  transition: all var(--transition);
+}
+.word-pick-btn:active { background: rgba(96,165,250,0.18); }
+.word-pick-btn.red {
+  border-color: rgba(248,113,113,0.3);
+  background: rgba(248,113,113,0.07);
+  color: var(--neon-red);
+}
+.word-pick-btn.red:active { background: rgba(248,113,113,0.18); }
+
+/* Lista słówek z checkboxami */
+.word-picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 360px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 4px;
+  background: var(--bg-base);
+}
+
+.word-pick-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background var(--transition);
+  border: 1px solid transparent;
+}
+.word-pick-row:hover { background: var(--bg-hover); }
+.word-pick-row.checked {
+  background: rgba(167,139,250,0.08);
+  border-color: rgba(167,139,250,0.2);
+}
+
+.word-pick-check {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--neon-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.word-pick-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+.word-pick-en { font-size: 0.88rem; font-weight: 500; }
+.word-pick-sep { font-size: 0.72rem; color: var(--text-muted); }
+.word-pick-pl  { font-size: 0.82rem; color: var(--neon-primary); }
+
+/* Przycisk rozwijania grupy */
+.admin-group-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  padding: 0;
+  margin-bottom: 6px;
+}
+
+.admin-group-chevron {
+  margin-left: auto;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+/* Rozwinięta lista słówek w grupie */
+.admin-group-expanded {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.admin-group-word-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 6px;
+  border-radius: 5px;
+  background: var(--bg-base);
+}
+.admin-group-word-num { font-size: 0.65rem; color: var(--text-muted); width: 18px; flex-shrink: 0; }
+.admin-group-word-en  { font-size: 0.82rem; font-weight: 500; flex: 1; }
+.admin-group-word-sep { font-size: 0.7rem;  color: var(--text-muted); }
+.admin-group-word-pl  { font-size: 0.8rem;  color: var(--neon-primary); flex: 1; }
+
+/* Zakładka "Moje" — 3 kolumny w size-toggle */
+.size-toggle {
+  grid-template-columns: 1fr 1fr 1fr;
+}
