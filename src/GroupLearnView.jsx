@@ -2,7 +2,6 @@ import FlashCard from './FlashCard.jsx'
 
 export default function GroupLearnView({ session, onFlip, onNext, onExit }) {
   if (!session) return null
-
   const { queue, index, flipped, done, group } = session
   const total    = queue.length
   const progress = (index / total) * 100
@@ -24,8 +23,6 @@ export default function GroupLearnView({ session, onFlip, onNext, onExit }) {
     )
   }
 
-  const word = queue[index]
-
   return (
     <div className="study">
       <div className="session-progress">
@@ -33,21 +30,12 @@ export default function GroupLearnView({ session, onFlip, onNext, onExit }) {
       </div>
       <div className="session-counter">{index + 1} / {total}</div>
 
-      <FlashCard
-        word={word}
-        flipped={flipped}
-        onFlip={onFlip}
-      />
+      <FlashCard word={queue[index]} flipped={flipped} onFlip={onFlip} />
 
+      {/* Podpowiedź — znika po odwróceniu (Dalej jest w topbarze) */}
       <div className="tap-hint">
-        {!flipped ? 'Dotknij kartę aby zobaczyć tłumaczenie' : ''}
+        {!flipped ? 'Dotknij kartę aby zobaczyć tłumaczenie' : 'Przycisk Dalej → w górze ekranu'}
       </div>
-
-      {flipped && (
-        <button className="start-btn" onClick={onNext}>
-          {index + 1 < total ? 'Dalej →' : 'Zakończ naukę'}
-        </button>
-      )}
     </div>
   )
 }

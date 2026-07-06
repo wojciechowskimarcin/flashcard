@@ -1,53 +1,51 @@
 import { useState, useCallback, useEffect } from 'react'
-import WORDS from './words.json'
 import { newCard, review, getDueCards, getStats } from './sm2.js'
 
-const STORAGE_KEY = 'flashcards_progress_v1'
+const PROGRESS_KEY = 'flashcards_progress_v1'
 
 function loadProgress() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY)
+    const raw = localStorage.getItem(PROGRESS_KEY)
     return raw ? JSON.parse(raw) : {}
-  } catch {
-    return {}
-  }
+  } catch { return {} }
 }
 
 function saveProgress(cards) {
   const map = {}
-  cards.forEach(c => { map[c.id] = c })
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(map))
+  cards.forEach(c => { map[c.word.id] = {
+    id: c.word.id, interval: c.interval, repetitions: c.repetitions,
+    easeFactor: c.easeFactor, nextReview: c.nextReview,
+    lastReview: c.lastReview, history: c.history,
+  }})
+  localStorage.setItem(PROGRESS_KEY, JSON.stringify(map))
 }
 
-/**
- * Inicjalizuje tablicę kart łącząc słówka z zapisanym postępem.
- */
-function initCards() {
+function buildCards(words) {
   const saved = loadProgress()
-  return WORDS.map(w => ({
+  return words.map(w => ({
     word: w,
     ...(saved[w.id] ?? newCard(w.id)),
   }))
 }
 
-export function useFlashcards() {
-  const [cards, setCards]       = useState(initCards)
-  const [session, setSession]   = useState(null)   // null | { queue, index, flipped, done }
-  const [view, setView]         = useState('home')  // 'home' | 'study' | 'stats'
+export function useFlashcards(words) {
+  const [cards, setCards]     = useState(() => buildCards(words))
+  const [session, setSession] = useState(null)
+  const [view, setView]       = useState('home')
 
-  // Zapisz do localStorage przy każdej zmianie kart
+  // Przebuduj karty gdy lista słówek się zmieni (admin dodał/usunął)
   useEffect(() => {
-    saveProgress(cards)
-  }, [cards])
+    setCards(buildCards(words))
+  }, [words])
+
+  useEffect(() => { saveProgress(cards) }, [cards])
 
   const stats    = getStats(cards)
   const dueCards = getDueCards(cards)
 
-  // ── Sesja nauki ─────────────────────────────────────────────────────────
-
   const startSession = useCallback(() => {
-    const queue = dueCards.slice(0, 20) // max 20 kart na sesję
-    if (queue.length === 0) return
+    const queue = dueCards.slice(0, 20)
+    if (!queue.length) return
     setSession({ queue, index: 0, flipped: false, done: false })
     setView('study')
   }, [dueCards])
@@ -61,17 +59,12 @@ export function useFlashcards() {
       if (!s) return s
       const card    = s.queue[s.index]
       const updated = review(card, quality)
-
-      // Zaktualizuj kartę w głównej tablicy
       setCards(prev => prev.map(c =>
         c.word.id === card.word.id ? { ...c, ...updated } : c
       ))
-
-      const nextIndex = s.index + 1
-      if (nextIndex >= s.queue.length) {
-        return { ...s, flipped: false, done: true }
-      }
-      return { ...s, index: nextIndex, flipped: false }
+      const next = s.index + 1
+      if (next >= s.queue.length) return { ...s, flipped: false, done: true }
+      return { ...s, index: next, flipped: false }
     })
   }, [])
 
@@ -80,14 +73,12 @@ export function useFlashcards() {
     setView('home')
   }, [])
 
-  // ── Reset ────────────────────────────────────────────────────────────────
-
   const resetProgress = useCallback(() => {
-    localStorage.removeItem(STORAGE_KEY)
-    setCards(initCards())
+    localStorage.removeItem(PROGRESS_KEY)
+    setCards(buildCards(words))
     setSession(null)
     setView('home')
-  }, [])
+  }, [words])
 
   return {
     cards, stats, dueCards,
