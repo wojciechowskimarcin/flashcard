@@ -12,7 +12,6 @@ import GroupFillView        from './GroupFillView.jsx'
 import SearchView           from './SearchView.jsx'
 import AdminLogin           from './AdminLogin.jsx'
 import AdminPanel           from './AdminPanel.jsx'
-import DirectionPicker      from './DirectionPicker.jsx'
 import OfflineBanner        from './OfflineBanner.jsx'
 
 export default function App() {
@@ -37,25 +36,27 @@ export default function App() {
     retryTest, exitGroup,
   } = useGroups()
 
-  // Modal wyboru kierunku
-  const [dirPicker, setDirPicker] = useState(null) // null | { group, mode }
+  // Kierunek nauki — przełącznik dla Ucz się i Testu
+  // Domyślnie EN→PL, przechowywany w localStorage
+  const [direction, setDirection] = useState(
+    () => localStorage.getItem('group_direction') || 'en-pl'
+  )
 
-  const handleLearnClick = (group) => setDirPicker({ group, mode: 'learn' })
-  const handleTestClick  = (group) => setDirPicker({ group, mode: 'test'  })
-  const handleFillClick  = (group) => startFill(group, words)
-
-  const handleDirectionChosen = (direction) => {
-    const { group, mode } = dirPicker
-    setDirPicker(null)
-    if (mode === 'learn') startLearn(group, direction)
-    else                  startTest(group, direction)
+  const toggleDirection = () => {
+    const next = direction === 'en-pl' ? 'pl-en' : 'en-pl'
+    setDirection(next)
+    localStorage.setItem('group_direction', next)
   }
+
+  const handleLearnClick = (group) => startLearn(group, direction)
+  const handleTestClick  = (group) => startTest(group, direction)
+  const handleFillClick  = (group) => startFill(group, words)
 
   const inGroupActivity = view === 'groups' &&
     (groupView === 'learn' || groupView === 'test' || groupView === 'fill')
   const showBack = view === 'study' || inGroupActivity
 
-  // Admin widok
+  // ── Admin widok ──────────────────────────────────────────────────────────
   if (view === 'admin') {
     if (!isAdmin) return (
       <div className="app">
@@ -80,6 +81,7 @@ export default function App() {
     )
   }
 
+  // ── Tytuł topbara ────────────────────────────────────────────────────────
   const topTitle = () => {
     if (view === 'home')   return '📚 Fiszki'
     if (view === 'study')  return '🧠 Nauka SR'
@@ -98,10 +100,13 @@ export default function App() {
     if (inGroupActivity)  { exitGroup();  return }
   }
 
+  // Przycisk Dalej (nauka grupy po odwróceniu)
   const showNextLearn = view === 'groups' && groupView === 'learn' &&
     groupSession && !groupSession.done && groupSession.flipped
 
-  // Retry fill — po ekranie wyników fill
+  // Przełącznik kierunku — widoczny tylko na liście grup (nie podczas sesji)
+  const showDirToggle = view === 'groups' && groupView === 'list'
+
   const handleFillRetry = () => {
     if (!groupSession) return
     startFill(groupSession.group, words)
@@ -109,39 +114,48 @@ export default function App() {
 
   return (
     <div className="app">
-      {/* Topbar */}
+      {/* ── Topbar ─────────────────────────────────────────────────────── */}
       <div className="topbar">
         {showBack
           ? <button className="icon-btn" onClick={handleBack}>‹</button>
           : <div style={{ width:36 }} />
         }
         <span className="topbar-title">{topTitle()}</span>
+
         <div style={{ display:'flex', gap:6, alignItems:'center' }}>
+          {/* Przycisk Dalej (nauka grupy) */}
           {showNextLearn && (
             <button className="topbar-next-btn" onClick={groupLearnNext}>
               {groupSession.index + 1 < groupSession.queue.length ? 'Dalej →' : 'Zakończ'}
             </button>
           )}
-          {!showBack && !showNextLearn && (
+
+          {/* Przełącznik kierunku na liście grup */}
+          {showDirToggle && (
+            <button
+              className={`dir-toggle-btn ${direction === 'pl-en' ? 'active' : ''}`}
+              onClick={toggleDirection}
+              title={direction === 'en-pl' ? 'Kliknij aby zmienić na PL→EN' : 'Kliknij aby zmienić na EN→PL'}
+            >
+              {direction === 'en-pl' ? '🇬🇧→🇵🇱' : '🇵🇱→🇬🇧'}
+            </button>
+          )}
+
+          {/* Ikona admina */}
+          {!showBack && !showNextLearn && !showDirToggle && (
+            <button className="icon-btn" onClick={() => setView('admin')} title="Admin">⚙️</button>
+          )}
+          {/* Admin ikona obok przełącznika kierunku */}
+          {showDirToggle && (
             <button className="icon-btn" onClick={() => setView('admin')} title="Admin">⚙️</button>
           )}
         </div>
       </div>
 
-      {/* Kierunek nauki — modal */}
-      {dirPicker && (
-        <DirectionPicker
-          group={dirPicker.group}
-          mode={dirPicker.mode}
-          onStart={handleDirectionChosen}
-          onClose={() => setDirPicker(null)}
-        />
-      )}
-
       {/* Baner offline */}
       <OfflineBanner />
 
-      {/* Widoki */}
+      {/* ── Widoki ─────────────────────────────────────────────────────── */}
       {view === 'home'   && <HomeView stats={stats} dueCards={dueCards} cards={cards} onStart={startSession} />}
       {view === 'study'  && <StudyView session={session} onFlip={flip} onAnswer={answer} onEnd={endSession} />}
       {view === 'stats'  && <StatsView stats={stats} cards={cards} onReset={resetProgress} />}
@@ -151,13 +165,19 @@ export default function App() {
         <GroupsView
           words={words}
           customGroups={customGroups}
+          direction={direction}
           onLearn={handleLearnClick}
           onTest={handleTestClick}
           onFill={handleFillClick}
         />
       )}
       {view === 'groups' && groupView === 'learn' && (
-        <GroupLearnView session={groupSession} onFlip={groupFlip} onNext={groupLearnNext} onExit={exitGroup} />
+        <GroupLearnView
+          session={groupSession}
+          onFlip={groupFlip}
+          onNext={groupLearnNext}
+          onExit={exitGroup}
+        />
       )}
       {view === 'groups' && groupView === 'test' && (
         <GroupTestView
@@ -178,7 +198,7 @@ export default function App() {
         />
       )}
 
-      {/* Bottom nav */}
+      {/* ── Bottom nav ─────────────────────────────────────────────────── */}
       {!showBack && (
         <nav className="bottom-nav">
           <button className={`nav-tab ${view==='home'   ? 'active':''}`} onClick={() => setView('home')}>
@@ -187,7 +207,10 @@ export default function App() {
           <button className={`nav-tab ${view==='search' ? 'active':''}`} onClick={() => setView('search')}>
             <span className="nav-icon">🔍</span>Szukaj
           </button>
-          <button className={`nav-tab ${view==='groups' ? 'active':''}`} onClick={() => { setView('groups'); setGroupView('list') }}>
+          <button
+            className={`nav-tab ${view==='groups' ? 'active':''}`}
+            onClick={() => { setView('groups'); setGroupView('list') }}
+          >
             <span className="nav-icon">📂</span>Grupy
           </button>
           <button className={`nav-tab ${view==='stats'  ? 'active':''}`} onClick={() => setView('stats')}>

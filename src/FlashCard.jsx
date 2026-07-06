@@ -104,9 +104,9 @@ export default function FlashCard({ word, flipped, onFlip, easeLabel = '', direc
   const backMain   = direction === 'en-pl' ? word.pl : word.en
   const backSub    = direction === 'en-pl' ? word.en : word.pl
   const frontLang  = direction === 'en-pl' ? '🇬🇧 angielski' : '🇵🇱 polski'
-  const backLang   = direction === 'en-pl' ? '🇵🇱 polskie tłumaczenie' : '🇬🇧 angielski'
+  const backLang   = direction === 'en-pl' ? '🇵🇱 polskie tłumaczenie' : '🇬🇧 angielski odpowiednik'
   const ttsText    = direction === 'en-pl' ? word.en : word.en // TTS zawsze EN
-  const showSentences = direction === 'en-pl' // zdania tylko w trybie EN→PL
+  const showSentences = true // zdania w obu kierunkach
 
   const handleWordClick = (e) => {
     e.stopPropagation()

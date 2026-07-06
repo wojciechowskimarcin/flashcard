@@ -3,7 +3,7 @@ import { makeGroups } from './groups.js'
 
 const AUTO_SIZES = [10, 20, 30, 50, 100]
 
-export default function GroupsView({ words, customGroups, onLearn, onTest, onFill }) {
+export default function GroupsView({ words, customGroups, direction, onLearn, onTest, onFill }) {
   const [tab, setTab]   = useState('custom')
   const [size, setSize] = useState(20)
 
@@ -56,6 +56,18 @@ export default function GroupsView({ words, customGroups, onLearn, onTest, onFil
         {tab === 'custom'
           ? 'Grupy niestandardowe · zarządzaj w ⚙️ → Grupy'
           : `${autoGroups.length} grup po ${size} słówek`}
+      </div>
+
+      {/* Wskaźnik aktywnego kierunku */}
+      <div className="direction-indicator">
+        <span className="direction-indicator-icon">
+          {direction === 'en-pl' ? '🇬🇧→🇵🇱' : '🇵🇱→🇬🇧'}
+        </span>
+        <span className="direction-indicator-text">
+          {direction === 'en-pl'
+            ? 'Angielski → Polski (zmień w ⊕ u góry)'
+            : 'Polski → Angielski (zmień w ⊕ u góry)'}
+        </span>
       </div>
 
       {displayGroups.length === 0 && (
