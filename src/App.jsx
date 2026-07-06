@@ -19,6 +19,7 @@ export default function App() {
     isAdmin, login, logout, loginError, loginLoading,
     words, addWord, updateWord, deleteWord, resetWords,
     customGroups, addGroup, updateGroup, deleteGroup,
+    settings, updateSetting,
   } = useAdmin()
 
   const {
@@ -75,6 +76,7 @@ export default function App() {
           onAdd={addWord} onUpdate={updateWord} onDelete={deleteWord} onResetWords={resetWords}
           customGroups={customGroups}
           onAddGroup={addGroup} onUpdateGroup={updateGroup} onDeleteGroup={deleteGroup}
+          settings={settings} onUpdateSetting={updateSetting}
           onLogout={() => { logout(); setView('home') }}
         />
       </div>
@@ -166,6 +168,7 @@ export default function App() {
           words={words}
           customGroups={customGroups}
           direction={direction}
+          groupTabFirst={settings?.groupTabFirst || 'auto'}
           onLearn={handleLearnClick}
           onTest={handleTestClick}
           onFill={handleFillClick}

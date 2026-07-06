@@ -3,12 +3,21 @@ import WORDS_DEFAULT from './words.json'
 
 const ADMIN_USER  = 'cytrynek'
 const WORDS_KEY   = 'admin_words_v1'
+const SETTINGS_KEY = 'admin_settings_v1'
 const GROUPS_KEY  = 'admin_groups_v1'
 const SESSION_KEY = 'admin_session_v1'
 
 async function sha256(str) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str))
   return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('')
+}
+
+export function loadSettings() {
+  try { const r = localStorage.getItem(SETTINGS_KEY); if (r) return JSON.parse(r) } catch {}
+  return { groupTabFirst: 'auto' }   // domyślnie: auto pierwsze
+}
+export function saveSettings(s) {
+  localStorage.setItem(SETTINGS_KEY, JSON.stringify(s))
 }
 
 export function loadWords() {
@@ -33,9 +42,11 @@ export function useAdmin() {
   const [loginLoading, setLoading]  = useState(false)
   const [words, setWordsState]      = useState(loadWords)
   const [customGroups, setCustomGroups] = useState(loadCustomGroups)
+  const [settings, setSettingsState]   = useState(loadSettings)
 
   useEffect(() => { saveWords(words) }, [words])
   useEffect(() => { saveCustomGroups(customGroups) }, [customGroups])
+  useEffect(() => { saveSettings(settings) }, [settings])
 
   // ── Auth ──────────────────────────────────────────────────────────────────
   const login = useCallback(async (user, pass) => {
@@ -86,8 +97,13 @@ export function useAdmin() {
     setCustomGroups(prev => prev.filter(g => g.id !== id))
   }, [])
 
+  const updateSetting = useCallback((key, value) => {
+    setSettingsState(prev => ({ ...prev, [key]: value }))
+  }, [])
+
   return {
     isAdmin, login, logout, loginError, loginLoading,
+    settings, updateSetting,
     words, addWord, updateWord, deleteWord, resetWords,
     customGroups, addGroup, updateGroup, deleteGroup,
   }

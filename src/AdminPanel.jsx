@@ -97,6 +97,44 @@ function GroupAssignment({ wordId, wordIndex, totalWords, customGroups, groupMem
           )}
         </div>
       )}
+      {/* ── USTAWIENIA ─────────────────────────────────────────────────── */}
+      {tab === 'settings' && (
+        <div className="admin-content">
+          <div className="admin-section-label">Widok grup</div>
+
+          <div className="settings-option-card">
+            <div className="settings-option-info">
+              <div className="settings-option-label">Domyślna zakładka grup</div>
+              <div className="settings-option-sub">
+                Która zakładka wyświetla się jako pierwsza po wejściu w Grupy
+              </div>
+            </div>
+            <div className="settings-toggle-row">
+              <button
+                className={`settings-tab-btn ${(settings?.groupTabFirst || 'auto') === 'auto' ? 'active' : ''}`}
+                onClick={() => onUpdateSetting('groupTabFirst', 'auto')}
+              >
+                🔄 Automatyczne
+              </button>
+              <button
+                className={`settings-tab-btn ${settings?.groupTabFirst === 'custom' ? 'active' : ''}`}
+                onClick={() => onUpdateSetting('groupTabFirst', 'custom')}
+              >
+                📂 Moje grupy
+              </button>
+            </div>
+            <div className="settings-option-hint">
+              Aktualnie pierwsza: <strong style={{ color: 'var(--neon-primary)' }}>
+                {settings?.groupTabFirst === 'custom' ? '📂 Moje grupy' : '🔄 Automatyczne'}
+              </strong>
+            </div>
+          </div>
+
+          <div className="admin-groups-info" style={{ marginTop: 8 }}>
+            Zmiana widoczna od razu — wróć do zakładki Grupy aby sprawdzić.
+          </div>
+        </div>
+      )}
     </div>
   )
 }
@@ -250,6 +288,7 @@ function ConfirmModal({ message, onConfirm, onClose }) {
 export default function AdminPanel({
   words, onAdd, onUpdate, onDelete, onResetWords,
   customGroups, onAddGroup, onUpdateGroup, onDeleteGroup,
+  settings, onUpdateSetting,
   onLogout,
 }) {
   const [tab, setTab]           = useState('words')
@@ -347,9 +386,10 @@ export default function AdminPanel({
 
       {/* Zakładki */}
       <div className="admin-tabs">
-        <button className={`admin-tab ${tab==='words'  ? 'active':''}`} onClick={() => setTab('words')}>📝 Słówka</button>
-        <button className={`admin-tab ${tab==='groups' ? 'active':''}`} onClick={() => setTab('groups')}>📂 Grupy</button>
-        <button className={`admin-tab ${tab==='auto'   ? 'active':''}`} onClick={() => setTab('auto')}>🔄 Auto</button>
+        <button className={`admin-tab ${tab==='words'    ? 'active':''}`} onClick={() => setTab('words')}>📝 Słówka</button>
+        <button className={`admin-tab ${tab==='groups'   ? 'active':''}`} onClick={() => setTab('groups')}>📂 Grupy</button>
+        <button className={`admin-tab ${tab==='auto'     ? 'active':''}`} onClick={() => setTab('auto')}>🔄 Auto</button>
+        <button className={`admin-tab ${tab==='settings' ? 'active':''}`} onClick={() => setTab('settings')}>⚙️</button>
       </div>
 
       {/* ── SŁÓWKA ─────────────────────────────────────────────────────── */}

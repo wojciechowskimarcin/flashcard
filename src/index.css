@@ -2257,3 +2257,55 @@ button {
 }
 .direction-indicator-icon { font-size: 0.9rem; flex-shrink: 0; }
 .direction-indicator-text { color: var(--text-muted); line-height: 1.3; }
+
+/* ═══════════════════════════════════════════
+   USTAWIENIA ADMINA
+═══════════════════════════════════════════ */
+
+.settings-option-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.settings-option-info { display: flex; flex-direction: column; gap: 3px; }
+.settings-option-label { font-size: 0.9rem; font-weight: 600; }
+.settings-option-sub { font-size: 0.75rem; color: var(--text-muted); line-height: 1.4; }
+
+.settings-toggle-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  padding: 4px;
+}
+
+.settings-tab-btn {
+  padding: 9px 8px;
+  border-radius: calc(var(--radius-md) - 2px);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  transition: all var(--transition);
+}
+.settings-tab-btn.active {
+  background: var(--bg-surface);
+  color: var(--neon-primary);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.settings-tab-btn:active { transform: scale(0.97); }
+
+.settings-option-hint {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  padding-top: 4px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}

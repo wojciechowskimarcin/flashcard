@@ -3,8 +3,8 @@ import { makeGroups } from './groups.js'
 
 const AUTO_SIZES = [10, 20, 30, 50, 100]
 
-export default function GroupsView({ words, customGroups, direction, onLearn, onTest, onFill }) {
-  const [tab, setTab]   = useState('custom')
+export default function GroupsView({ words, customGroups, direction, groupTabFirst, onLearn, onTest, onFill }) {
+  const [tab, setTab]   = useState(groupTabFirst || 'auto')
   const [size, setSize] = useState(20)
 
   const autoGroups = useMemo(() => makeGroups(words, size), [words, size])
@@ -29,12 +29,24 @@ export default function GroupsView({ words, customGroups, direction, onLearn, on
     <div className="groups-list">
       {/* Zakładki: Moje / Auto */}
       <div className="size-toggle" style={{ gridTemplateColumns: '1fr 1fr' }}>
-        <button className={`size-btn ${tab==='custom' ? 'active':''}`} onClick={() => setTab('custom')}>
-          📂 Moje grupy
-        </button>
-        <button className={`size-btn ${tab==='auto' ? 'active':''}`} onClick={() => setTab('auto')}>
-          🔄 Automatyczne
-        </button>
+        {groupTabFirst === 'custom'
+          ? <>
+              <button className={`size-btn ${tab==='custom' ? 'active':''}`} onClick={() => setTab('custom')}>
+                📂 Moje grupy
+              </button>
+              <button className={`size-btn ${tab==='auto' ? 'active':''}`} onClick={() => setTab('auto')}>
+                🔄 Automatyczne
+              </button>
+            </>
+          : <>
+              <button className={`size-btn ${tab==='auto' ? 'active':''}`} onClick={() => setTab('auto')}>
+                🔄 Automatyczne
+              </button>
+              <button className={`size-btn ${tab==='custom' ? 'active':''}`} onClick={() => setTab('custom')}>
+                📂 Moje grupy
+              </button>
+            </>
+        }
       </div>
 
       {/* Wybór rozmiaru auto-grup */}
