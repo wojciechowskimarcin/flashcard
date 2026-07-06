@@ -1,16 +1,19 @@
-import { useFlashcards }  from './useFlashcards.js'
-import OfflineBanner       from './OfflineBanner.jsx'
-import { useGroups }      from './useGroups.js'
-import { useAdmin }       from './useAdmin.js'
-import HomeView           from './HomeView.jsx'
-import StudyView          from './StudyView.jsx'
-import StatsView          from './StatsView.jsx'
-import GroupsView         from './GroupsView.jsx'
-import GroupLearnView     from './GroupLearnView.jsx'
-import GroupTestView      from './GroupTestView.jsx'
-import SearchView         from './SearchView.jsx'
-import AdminLogin         from './AdminLogin.jsx'
-import AdminPanel         from './AdminPanel.jsx'
+import { useState }         from 'react'
+import { useFlashcards }    from './useFlashcards.js'
+import { useGroups }        from './useGroups.js'
+import { useAdmin }         from './useAdmin.js'
+import HomeView             from './HomeView.jsx'
+import StudyView            from './StudyView.jsx'
+import StatsView            from './StatsView.jsx'
+import GroupsView           from './GroupsView.jsx'
+import GroupLearnView       from './GroupLearnView.jsx'
+import GroupTestView        from './GroupTestView.jsx'
+import GroupFillView        from './GroupFillView.jsx'
+import SearchView           from './SearchView.jsx'
+import AdminLogin           from './AdminLogin.jsx'
+import AdminPanel           from './AdminPanel.jsx'
+import DirectionPicker      from './DirectionPicker.jsx'
+import OfflineBanner        from './OfflineBanner.jsx'
 
 export default function App() {
   const {
@@ -27,29 +30,43 @@ export default function App() {
 
   const {
     groupView, setGroupView, groupSession,
-    startLearn, startTest,
-    groupFlip, groupLearnNext, groupTestAnswer,
+    startLearn, startTest, startFill,
+    groupFlip, groupLearnNext,
+    groupTestAnswer,
+    groupFillAnswer, groupFillNext,
     retryTest, exitGroup,
   } = useGroups()
 
+  // Modal wyboru kierunku
+  const [dirPicker, setDirPicker] = useState(null) // null | { group, mode }
+
+  const handleLearnClick = (group) => setDirPicker({ group, mode: 'learn' })
+  const handleTestClick  = (group) => setDirPicker({ group, mode: 'test'  })
+  const handleFillClick  = (group) => startFill(group, words)
+
+  const handleDirectionChosen = (direction) => {
+    const { group, mode } = dirPicker
+    setDirPicker(null)
+    if (mode === 'learn') startLearn(group, direction)
+    else                  startTest(group, direction)
+  }
+
   const inGroupActivity = view === 'groups' &&
-    (groupView === 'learn' || groupView === 'test')
+    (groupView === 'learn' || groupView === 'test' || groupView === 'fill')
   const showBack = view === 'study' || inGroupActivity
 
-  // ── Admin widok ──────────────────────────────────────────────────────────
+  // Admin widok
   if (view === 'admin') {
-    if (!isAdmin) {
-      return (
-        <div className="app">
-          <div className="topbar">
-            <button className="icon-btn" onClick={() => setView('home')}>‹</button>
-            <span className="topbar-title">🔐 Logowanie</span>
-            <div style={{ width:36 }} />
-          </div>
-          <AdminLogin onLogin={login} error={loginError} loading={loginLoading} />
+    if (!isAdmin) return (
+      <div className="app">
+        <div className="topbar">
+          <button className="icon-btn" onClick={() => setView('home')}>‹</button>
+          <span className="topbar-title">🔐 Logowanie</span>
+          <div style={{ width:36 }} />
         </div>
-      )
-    }
+        <AdminLogin onLogin={login} error={loginError} loading={loginLoading} />
+      </div>
+    )
     return (
       <div className="app app-admin">
         <AdminPanel
@@ -63,7 +80,6 @@ export default function App() {
     )
   }
 
-  // ── Tytuł topbara ────────────────────────────────────────────────────────
   const topTitle = () => {
     if (view === 'home')   return '📚 Fiszki'
     if (view === 'study')  return '🧠 Nauka SR'
@@ -72,6 +88,7 @@ export default function App() {
     if (view === 'groups') {
       if (groupView === 'learn') return `📖 ${groupSession?.group?.label}`
       if (groupView === 'test')  return `✏️ ${groupSession?.group?.label}`
+      if (groupView === 'fill')  return `🧩 ${groupSession?.group?.label}`
       return '📂 Grupy'
     }
   }
@@ -81,8 +98,14 @@ export default function App() {
     if (inGroupActivity)  { exitGroup();  return }
   }
 
-  const showNext = view === 'groups' && groupView === 'learn' &&
+  const showNextLearn = view === 'groups' && groupView === 'learn' &&
     groupSession && !groupSession.done && groupSession.flipped
+
+  // Retry fill — po ekranie wyników fill
+  const handleFillRetry = () => {
+    if (!groupSession) return
+    startFill(groupSession.group, words)
+  }
 
   return (
     <div className="app">
@@ -94,16 +117,29 @@ export default function App() {
         }
         <span className="topbar-title">{topTitle()}</span>
         <div style={{ display:'flex', gap:6, alignItems:'center' }}>
-          {showNext && (
+          {showNextLearn && (
             <button className="topbar-next-btn" onClick={groupLearnNext}>
               {groupSession.index + 1 < groupSession.queue.length ? 'Dalej →' : 'Zakończ'}
             </button>
           )}
-          {!showBack && !showNext && (
+          {!showBack && !showNextLearn && (
             <button className="icon-btn" onClick={() => setView('admin')} title="Admin">⚙️</button>
           )}
         </div>
       </div>
+
+      {/* Kierunek nauki — modal */}
+      {dirPicker && (
+        <DirectionPicker
+          group={dirPicker.group}
+          mode={dirPicker.mode}
+          onStart={handleDirectionChosen}
+          onClose={() => setDirPicker(null)}
+        />
+      )}
+
+      {/* Baner offline */}
+      <OfflineBanner />
 
       {/* Widoki */}
       {view === 'home'   && <HomeView stats={stats} dueCards={dueCards} cards={cards} onStart={startSession} />}
@@ -115,19 +151,32 @@ export default function App() {
         <GroupsView
           words={words}
           customGroups={customGroups}
-          onLearn={startLearn}
-          onTest={startTest}
+          onLearn={handleLearnClick}
+          onTest={handleTestClick}
+          onFill={handleFillClick}
         />
       )}
       {view === 'groups' && groupView === 'learn' && (
         <GroupLearnView session={groupSession} onFlip={groupFlip} onNext={groupLearnNext} onExit={exitGroup} />
       )}
       {view === 'groups' && groupView === 'test' && (
-        <GroupTestView session={groupSession} onFlip={groupFlip} onAnswer={groupTestAnswer} onRetry={retryTest} onExit={exitGroup} />
+        <GroupTestView
+          session={groupSession}
+          onFlip={groupFlip}
+          onAnswer={groupTestAnswer}
+          onRetry={() => { retryTest('test'); setGroupView('test') }}
+          onRetryFill={groupSession?.group?.words?.some(w=>w.s1_en||w.s2_en) ? handleFillRetry : null}
+          onExit={exitGroup}
+        />
       )}
-
-      {/* Baner offline */}
-      <OfflineBanner />
+      {view === 'groups' && groupView === 'fill' && (
+        <GroupFillView
+          session={groupSession}
+          onAnswer={groupFillAnswer}
+          onNext={groupSession?.done ? handleFillRetry : groupFillNext}
+          onExit={exitGroup}
+        />
+      )}
 
       {/* Bottom nav */}
       {!showBack && (

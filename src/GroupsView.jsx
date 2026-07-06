@@ -1,67 +1,76 @@
 import { useState, useMemo } from 'react'
 import { makeGroups } from './groups.js'
-import { loadCustomGroups } from './useAdmin.js'
 
-export default function GroupsView({ words, customGroups, onLearn, onTest }) {
-  const [tab, setTab] = useState('custom') // 'custom' | '20' | '10'
+const AUTO_SIZES = [10, 20, 30, 50, 100]
 
-  const autoGroups20 = useMemo(() => makeGroups(words, 20), [words])
-  const autoGroups10 = useMemo(() => makeGroups(words, 10), [words])
+export default function GroupsView({ words, customGroups, onLearn, onTest, onFill }) {
+  const [tab, setTab]   = useState('custom')
+  const [size, setSize] = useState(20)
 
-  // Rozwiń słówka grup niestandardowych
+  const autoGroups = useMemo(() => makeGroups(words, size), [words, size])
+
   const resolvedCustom = useMemo(() =>
-    customGroups.map(g => ({
-      id:    `custom_${g.id}`,
-      label: g.name,
-      size:  g.wordIds.length,
-      range: `${g.wordIds.length} wybranych`,
-      words: g.wordIds.map(id => words.find(w => w.id === id)).filter(Boolean),
-    })).filter(g => g.words.length > 0)
+    customGroups
+      .map(g => ({
+        id:    `custom_${g.id}`,
+        label: g.name,
+        size:  g.wordIds.length,
+        range: `${g.wordIds.length} wybranych`,
+        words: g.wordIds.map(id => words.find(w => w.id === id)).filter(Boolean),
+      }))
+      .filter(g => g.words.length > 0)
   , [customGroups, words])
 
-  const displayGroups = tab === 'custom' ? resolvedCustom
-    : tab === '20' ? autoGroups20
-    : autoGroups10
+  const displayGroups = tab === 'custom' ? resolvedCustom : autoGroups
+
+  const hasFillable = (group) => group.words.some(w => w.s1_en || w.s2_en)
 
   return (
     <div className="groups-list">
-      {/* Przełącznik zakładek */}
-      <div className="size-toggle" style={{ gridTemplateColumns: '1fr 1fr 1fr' }}>
+      {/* Zakładki: Moje / Auto */}
+      <div className="size-toggle" style={{ gridTemplateColumns: '1fr 1fr' }}>
         <button className={`size-btn ${tab==='custom' ? 'active':''}`} onClick={() => setTab('custom')}>
-          📂 Moje
+          📂 Moje grupy
         </button>
-        <button className={`size-btn ${tab==='20' ? 'active':''}`} onClick={() => setTab('20')}>
-          Po 20
-        </button>
-        <button className={`size-btn ${tab==='10' ? 'active':''}`} onClick={() => setTab('10')}>
-          Po 10
+        <button className={`size-btn ${tab==='auto' ? 'active':''}`} onClick={() => setTab('auto')}>
+          🔄 Automatyczne
         </button>
       </div>
 
-      {tab === 'custom' && (
-        <div className="section-hint">
-          Grupy tworzone przez admina · zarządzaj w ⚙️ → Grupy
+      {/* Wybór rozmiaru auto-grup */}
+      {tab === 'auto' && (
+        <div className="size-picker-row">
+          {AUTO_SIZES.map(s => (
+            <button
+              key={s}
+              className={`size-chip ${size === s ? 'active' : ''}`}
+              onClick={() => setSize(s)}
+            >
+              po {s}
+            </button>
+          ))}
         </div>
       )}
-      {tab !== 'custom' && (
-        <div className="section-hint">Grupy auto generowane z listy słówek</div>
-      )}
 
-      {/* Pusta lista */}
+      <div className="section-hint">
+        {tab === 'custom'
+          ? 'Grupy niestandardowe · zarządzaj w ⚙️ → Grupy'
+          : `${autoGroups.length} grup po ${size} słówek`}
+      </div>
+
       {displayGroups.length === 0 && (
         <div className="admin-empty" style={{ padding: '2.5rem 0' }}>
           <div style={{ fontSize: '2rem', marginBottom: 8 }}>📂</div>
           {tab === 'custom'
             ? <><p>Brak grup niestandardowych.</p>
                 <p style={{ fontSize:'0.78rem', color:'var(--text-muted)', marginTop:6 }}>
-                  Wejdź w ⚙️ → Grupy aby utworzyć pierwszą grupę.
+                  Wejdź w ⚙️ → Grupy aby utworzyć.
                 </p></>
             : <p>Brak słówek.</p>
           }
         </div>
       )}
 
-      {/* Karty grup */}
       {displayGroups.map((group, i) => (
         <div key={group.id} className="group-card">
           <div className="group-card-header">
@@ -71,6 +80,7 @@ export default function GroupsView({ words, customGroups, onLearn, onTest }) {
             </div>
             <div className="group-num">#{i + 1}</div>
           </div>
+
           <div className="group-preview">
             {group.words.slice(0, 3).map(w => (
               <span key={w.id} className="group-preview-word">{w.en}</span>
@@ -79,9 +89,22 @@ export default function GroupsView({ words, customGroups, onLearn, onTest }) {
               <span className="group-preview-more">+{group.words.length - 3}</span>
             )}
           </div>
-          <div className="group-actions">
-            <button className="group-btn group-btn-learn" onClick={() => onLearn(group)}>📖 Ucz się</button>
-            <button className="group-btn group-btn-test"  onClick={() => onTest(group)}>✏️ Test</button>
+
+          {/* Przyciski akcji — 3 kolumny */}
+          <div className="group-actions group-actions-3">
+            <button className="group-btn group-btn-learn" onClick={() => onLearn(group)}>
+              📖 Ucz się
+            </button>
+            <button className="group-btn group-btn-test" onClick={() => onTest(group)}>
+              ✏️ Test
+            </button>
+            <button
+              className={`group-btn group-btn-fill ${!hasFillable(group) ? 'disabled' : ''}`}
+              onClick={() => hasFillable(group) && onFill(group)}
+              title={hasFillable(group) ? 'Test ze zdań' : 'Brak zdań w tej grupie'}
+            >
+              🧩 Zdania
+            </button>
           </div>
         </div>
       ))}
