@@ -1,4 +1,5 @@
 import { useFlashcards }  from './useFlashcards.js'
+import OfflineBanner       from './OfflineBanner.jsx'
 import { useGroups }      from './useGroups.js'
 import { useAdmin }       from './useAdmin.js'
 import HomeView           from './HomeView.jsx'
@@ -124,6 +125,9 @@ export default function App() {
       {view === 'groups' && groupView === 'test' && (
         <GroupTestView session={groupSession} onFlip={groupFlip} onAnswer={groupTestAnswer} onRetry={retryTest} onExit={exitGroup} />
       )}
+
+      {/* Baner offline */}
+      <OfflineBanner />
 
       {/* Bottom nav */}
       {!showBack && (
